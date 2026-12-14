@@ -661,6 +661,12 @@ h3 {
   font-size: var(--text-2xl);
 }
 
+.tier__price-row {
+  display: flex;
+  align-items: baseline;
+  gap: var(--space-md);
+}
+
 .tier__price {
   font-family: var(--font-display);
   font-weight: 200;
@@ -668,6 +674,145 @@ h3 {
   line-height: 0.95;
   font-variant-numeric: tabular-nums;
   color: var(--color-ink);
+}
+
+.tier__compare {
+  font-family: var(--font-display);
+  font-weight: 200;
+  font-size: clamp(2rem, 2.8vw, 2.75rem);
+  line-height: 1;
+  color: var(--color-muted);
+  text-decoration: line-through;
+  font-variant-numeric: tabular-nums;
+}
+
+.tier__tag {
+  font-family: var(--font-body);
+  font-size: var(--text-xs);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--color-accent);
+}
+
+/* 48-Hour Process Grid */
+.process-section,
+.faq-section {
+  padding-block: var(--section-gap-s) var(--section-gap);
+  border-top: var(--rule-hair) solid var(--color-rule);
+}
+
+.process-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  border-top: var(--rule-hair) solid var(--color-rule);
+  border-bottom: var(--rule-hair) solid var(--color-rule);
+}
+
+.process-step {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+  padding: var(--space-xl) var(--space-lg);
+  border-right: var(--rule-hair) solid var(--color-rule);
+}
+
+.process-step:last-child {
+  border-right: 0;
+}
+
+.process-step__meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-sm);
+  font-family: var(--font-display);
+  font-size: var(--text-xl);
+  color: var(--color-accent);
+  text-transform: uppercase;
+}
+
+.process-step__title {
+  font-size: var(--text-2xl);
+}
+
+.process-step__body {
+  color: var(--color-ink-2);
+  font-size: var(--text-md);
+  line-height: 1.55;
+}
+
+/* Buyer FAQ Accordion */
+.faq-list {
+  border-top: var(--rule-hair) solid var(--color-rule);
+}
+
+.faq-item {
+  border-bottom: var(--rule-hair) solid var(--color-rule);
+}
+
+.faq-item summary {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-lg);
+  padding: var(--space-lg) 0;
+  cursor: pointer;
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: var(--text-2xl);
+  text-transform: uppercase;
+  color: var(--color-ink);
+  transition: color var(--dur-micro) var(--ease-out);
+}
+
+.faq-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq-item summary:hover {
+  color: var(--color-accent);
+}
+
+.faq-item summary::after {
+  content: "+";
+  font-family: var(--font-body);
+  font-weight: 300;
+  font-size: var(--text-2xl);
+  color: var(--color-accent);
+  flex-shrink: 0;
+}
+
+.faq-item[open] summary::after {
+  content: "−";
+}
+
+.faq-item__body {
+  padding-bottom: var(--space-lg);
+  color: var(--color-ink-2);
+  max-width: 68ch;
+  line-height: 1.6;
+}
+
+.contact-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-md);
+}
+
+.form-status {
+  font-size: var(--text-sm);
+  min-height: 1.4em;
+  color: var(--color-muted);
+}
+
+.form-status--ok {
+  color: var(--color-success);
+}
+
+.form-status--err {
+  color: var(--color-error);
 }
 
 .tier__note {
@@ -886,8 +1031,18 @@ h3 {
   }
 
   .pricing-grid,
+  .process-grid,
   .stills-grid {
     grid-template-columns: minmax(0, 1fr);
+  }
+
+  .process-step {
+    border-right: 0;
+    border-bottom: var(--rule-hair) solid var(--color-rule);
+  }
+
+  .process-step:last-child {
+    border-bottom: 0;
   }
 
   .tier {
