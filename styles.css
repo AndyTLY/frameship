@@ -204,6 +204,7 @@ h3 {
   font-size: var(--text-md);
   color: var(--color-ink-2);
   text-decoration: none;
+  white-space: nowrap;
   padding-block: var(--space-xs);
   border-bottom: var(--rule-hair) solid transparent;
   transition:
@@ -221,6 +222,66 @@ h3 {
   display: flex;
   align-items: center;
   gap: var(--space-sm);
+}
+
+/* Language Switcher (Darkroom Hairline Segmented Control) */
+.lang-switch {
+  display: inline-flex;
+  align-items: stretch;
+  border: var(--rule-hair) solid var(--color-rule);
+  background: var(--color-paper-2);
+  min-height: 40px;
+}
+
+.lang-switch__btn {
+  appearance: none;
+  border: 0;
+  border-right: var(--rule-hair) solid var(--color-rule);
+  background: transparent;
+  color: var(--color-muted);
+  font-family: var(--font-body);
+  font-size: var(--text-xs);
+  font-weight: 400;
+  letter-spacing: 0.04em;
+  padding: 0 11px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition:
+    color var(--dur-micro) var(--ease-out),
+    background-color var(--dur-micro) var(--ease-out);
+}
+
+.lang-switch__btn:last-child {
+  border-right: 0;
+}
+
+.lang-switch__btn:hover {
+  color: var(--color-ink);
+  background: var(--color-paper-3);
+}
+
+.lang-switch__btn.is-active,
+.lang-switch__btn[aria-pressed="true"] {
+  background: var(--color-accent);
+  color: var(--color-accent-ink);
+  font-weight: 600;
+}
+
+.mobile-drawer__lang {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-md);
+  padding-top: var(--space-md);
+  margin-top: var(--space-xs);
+  border-top: var(--rule-hair) solid var(--color-rule);
+}
+
+.mobile-drawer__lang-label {
+  font-size: var(--text-xs);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-muted);
 }
 
 .mobile-menu-btn {
@@ -1499,4 +1560,147 @@ h3 {
     flex-direction: column;
     align-items: flex-start;
   }
+
+  .nav-right .lang-switch {
+    display: none;
+  }
+}
+
+/* CJK Typography Refinements (繁體中文 / 简体中文) */
+html[data-lang="zh-Hant"] {
+  --font-display: "Barlow", "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+  --font-body: "Barlow", "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+  --display-weight: 600;
+  --tracking-display: -0.01em;
+}
+
+html[data-lang="zh-Hans"] {
+  --font-display: "Barlow", "PingFang SC", "Noto Sans SC", "Microsoft YaHei", sans-serif;
+  --font-body: "Barlow", "PingFang SC", "Noto Sans SC", "Microsoft YaHei", sans-serif;
+  --display-weight: 600;
+  --tracking-display: -0.01em;
+}
+
+html[data-lang^="zh"] body {
+  line-height: 1.75;
+}
+
+html[data-lang^="zh"] h1,
+html[data-lang^="zh"] h2,
+html[data-lang^="zh"] h3,
+html[data-lang^="zh"] .figure {
+  text-transform: none;
+  font-weight: 600;
+  line-height: 1.22;
+}
+
+html[data-lang^="zh"] .wordmark {
+  font-family: "Sofia Sans Extra Condensed", ui-sans-serif, sans-serif;
+  font-weight: 400;
+  text-transform: uppercase;
+}
+
+html[data-lang^="zh"] .tier__price {
+  font-family: "Sofia Sans Extra Condensed", ui-sans-serif, sans-serif;
+  font-weight: 200;
+  line-height: 0.95;
+}
+
+html[data-lang^="zh"] .btn {
+  font-size: 0.95rem;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  text-transform: none;
+}
+
+html[data-lang^="zh"] .btn--quiet {
+  font-size: var(--text-sm);
+  font-weight: 400;
+}
+
+html[data-lang^="zh"] .mobile-menu-btn {
+  font-size: 0.95rem;
+  font-weight: 500;
+  text-transform: none;
+}
+
+html[data-lang^="zh"] .mobile-drawer__link {
+  font-size: 1.15rem;
+  font-weight: 500;
+  text-transform: none;
+}
+
+html[data-lang^="zh"] .nav-links {
+  gap: var(--space-lg);
+}
+
+html[data-lang^="zh"] .nav-link {
+  font-size: 0.95rem;
+}
+
+html[data-lang^="zh"] .hero__title {
+  font-size: clamp(2.25rem, 3.8vw, 3.5rem);
+  line-height: 1.15;
+  max-width: 12em;
+}
+
+html[data-lang^="zh"] .page-hero__title {
+  font-size: clamp(2.1rem, 3.6vw, 3.25rem);
+  line-height: 1.18;
+  max-width: 16em;
+}
+
+html[data-lang^="zh"] .section-head__title {
+  font-size: clamp(1.7rem, 2.6vw, 2.5rem);
+  line-height: 1.24;
+  max-width: 18em;
+}
+
+html[data-lang^="zh"] .close-letter__title {
+  font-size: clamp(1.9rem, 3vw, 2.85rem);
+  line-height: 1.22;
+  max-width: 14em;
+}
+
+html[data-lang^="zh"] .cta-band__title {
+  font-size: clamp(1.55rem, 2.4vw, 2.2rem);
+  line-height: 1.26;
+}
+
+html[data-lang^="zh"] .model-card__title,
+html[data-lang^="zh"] .hub-card__title,
+html[data-lang^="zh"] .timeline-row__title,
+html[data-lang^="zh"] .process-step__title,
+html[data-lang^="zh"] .tier__name {
+  font-size: clamp(1.2rem, 1.35vw, 1.45rem);
+  line-height: 1.32;
+  font-weight: 600;
+}
+
+html[data-lang^="zh"] .chapter-btn {
+  font-size: 0.92rem;
+  font-weight: 500;
+  text-transform: none;
+}
+
+html[data-lang^="zh"] .compare-table thead th {
+  font-size: 0.95rem;
+  line-height: 1.35;
+  text-transform: none;
+}
+
+html[data-lang^="zh"] .faq-item summary {
+  font-size: 1.12rem;
+  line-height: 1.4;
+  text-transform: none;
+}
+
+html[data-lang^="zh"] .page-hero__kicker,
+html[data-lang^="zh"] .model-card__spec-k,
+html[data-lang^="zh"] .about-facts__label,
+html[data-lang^="zh"] .sheet__label,
+html[data-lang^="zh"] .hub-card__num,
+html[data-lang^="zh"] .process-step__meta {
+  letter-spacing: 0.05em;
+  text-transform: none;
 }

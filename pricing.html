@@ -11,7 +11,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Extra+Condensed:wght@200;400&family=Barlow:wght@300;400&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="styles.css" />
   </head>
-  <body>
+  <body data-page="pricing">
     <header class="site-nav">
       <div class="container site-nav__inner">
         <a class="brand-lockup" href="index.html" aria-label="FrameShip home">
@@ -24,26 +24,39 @@
           <span class="wordmark">FrameShip</span>
         </a>
         <nav class="nav-links" aria-label="Primary">
-          <a class="nav-link" href="craft.html">3D Craft</a>
-          <a class="nav-link" href="work.html">Selected Films</a>
-          <a class="nav-link" href="process.html">48h Process</a>
-          <a class="nav-link" href="pricing.html" aria-current="page">Pricing</a>
-          <a class="nav-link" href="faq.html">FAQ</a>
+          <a class="nav-link" href="craft.html" data-i18n="common.nav.craft">3D Craft</a>
+          <a class="nav-link" href="work.html" data-i18n="common.nav.work">Selected Films</a>
+          <a class="nav-link" href="process.html" data-i18n="common.nav.process">48h Process</a>
+          <a class="nav-link" href="pricing.html" aria-current="page" data-i18n="common.nav.pricing">Pricing</a>
+          <a class="nav-link" href="faq.html" data-i18n="common.nav.faq">FAQ</a>
         </nav>
         <div class="nav-right">
-          <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-expanded="false" aria-controls="mobile-drawer">Menu</button>
-          <a class="btn btn--primary" href="book.html"><span>Book a film</span></a>
+          <div class="lang-switch" role="group" aria-label="Language">
+            <button type="button" class="lang-switch__btn" data-lang-btn="en" title="English" aria-pressed="true">EN</button>
+            <button type="button" class="lang-switch__btn" data-lang-btn="zh-Hant" title="繁體中文" aria-pressed="false">繁</button>
+            <button type="button" class="lang-switch__btn" data-lang-btn="zh-Hans" title="简体中文" aria-pressed="false">简</button>
+          </div>
+          <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-expanded="false" aria-controls="mobile-drawer" data-i18n="common.nav.menu">Menu</button>
+          <a class="btn btn--primary" href="book.html"><span data-i18n="common.nav.book">Book a film</span></a>
         </div>
       </div>
       <div class="mobile-drawer" id="mobile-drawer" hidden>
         <div class="container mobile-drawer__inner">
-          <a class="mobile-drawer__link" href="index.html">Home</a>
-          <a class="mobile-drawer__link" href="craft.html">3D Craft</a>
-          <a class="mobile-drawer__link" href="work.html">Selected Films &amp; Models</a>
-          <a class="mobile-drawer__link" href="process.html">48h Process</a>
-          <a class="mobile-drawer__link" href="pricing.html" aria-current="page">Pricing &amp; Comparison</a>
-          <a class="mobile-drawer__link" href="faq.html">FAQ &amp; Studio</a>
-          <a class="mobile-drawer__link" href="book.html">Book a Film / Free Preview</a>
+          <a class="mobile-drawer__link" href="index.html" data-i18n="common.drawer.home">Home</a>
+          <a class="mobile-drawer__link" href="craft.html" data-i18n="common.drawer.craft">3D Craft</a>
+          <a class="mobile-drawer__link" href="work.html" data-i18n="common.drawer.work">Selected Films &amp; Models</a>
+          <a class="mobile-drawer__link" href="process.html" data-i18n="common.drawer.process">48h Process</a>
+          <a class="mobile-drawer__link" href="pricing.html" aria-current="page" data-i18n="common.drawer.pricing">Pricing &amp; Comparison</a>
+          <a class="mobile-drawer__link" href="faq.html" data-i18n="common.drawer.faq">FAQ &amp; Studio</a>
+          <a class="mobile-drawer__link" href="book.html" data-i18n="common.drawer.book">Book a Film / Free Preview</a>
+          <div class="mobile-drawer__lang">
+            <span class="mobile-drawer__lang-label" data-i18n="common.drawer.langLabel">Language</span>
+            <div class="lang-switch" role="group" aria-label="Language">
+              <button type="button" class="lang-switch__btn" data-lang-btn="en" aria-pressed="true">EN</button>
+              <button type="button" class="lang-switch__btn" data-lang-btn="zh-Hant" aria-pressed="false">繁體中文</button>
+              <button type="button" class="lang-switch__btn" data-lang-btn="zh-Hans" aria-pressed="false">简体中文</button>
+            </div>
+          </div>
         </div>
       </div>
       <div class="scroll-bar" id="scroll-bar" aria-hidden="true"></div>
@@ -52,9 +65,9 @@
     <main>
       <section class="page-hero">
         <div class="container">
-          <div class="page-hero__kicker">04 · Transparent Flat Rates</div>
-          <h1 class="page-hero__title">Founding client pricing</h1>
-          <p class="page-hero__lede">
+          <div class="page-hero__kicker" data-i18n="pricing.hero.kicker">04 · Transparent Flat Rates</div>
+          <h1 class="page-hero__title" data-i18n="pricing.hero.title">Founding client pricing</h1>
+          <p class="page-hero__lede" data-i18n="pricing.hero.lede">
             Introductory flat rates while we build our first three public client case studies. Half to start, balance on approval — zero hidden agency fees.
           </p>
         </div>
@@ -62,63 +75,63 @@
 
       <section class="well grained" aria-labelledby="tiers-heading">
         <div class="container">
-          <h2 id="tiers-heading" class="visually-hidden">Package Tiers</h2>
+          <h2 id="tiers-heading" class="visually-hidden" data-i18n="pricing.tiers.heading">Package Tiers</h2>
           <div class="pricing-grid">
             <article class="tier">
               <div class="tier__top">
                 <div class="tier__head">
-                  <h3 class="tier__name">Launch Teaser</h3>
+                  <h3 class="tier__name" data-i18n="pricing.t1.name">Launch Teaser</h3>
                   <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" /></svg>
                 </div>
                 <div class="tier__price">$199</div>
-                <p class="tier__note">Fast, punchy cut for an X announcement or hero loop.</p>
+                <p class="tier__note" data-i18n="pricing.t1.note">Fast, punchy cut for an X announcement or hero loop.</p>
                 <ul class="tier__list">
-                  <li><span>25 to 30 seconds in 16:9</span></li>
-                  <li><span>Choice of any 1 film model</span></li>
-                  <li><span>Cleared soundtrack &amp; tactile UI SFX</span></li>
-                  <li><span>1 revision round within 48 hours</span></li>
+                  <li><span data-i18n="pricing.t1.l1">25 to 30 seconds in 16:9</span></li>
+                  <li><span data-i18n="pricing.t1.l2">Choice of any 1 film model</span></li>
+                  <li><span data-i18n="pricing.t1.l3">Cleared soundtrack &amp; tactile UI SFX</span></li>
+                  <li><span data-i18n="pricing.t1.l4">1 revision round within 48 hours</span></li>
                 </ul>
               </div>
-              <a class="btn" href="book.html?plan=Launch+Teaser">Choose Launch Teaser</a>
+              <a class="btn" href="book.html?plan=Launch+Teaser" data-i18n="pricing.t1.cta">Choose Launch Teaser</a>
             </article>
 
             <article class="tier tier--featured">
               <div class="tier__top">
                 <div class="tier__head">
-                  <h3 class="tier__name">Full Launch Film</h3>
+                  <h3 class="tier__name" data-i18n="pricing.t2.name">Full Launch Film</h3>
                   <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 2l9 5v10l-9 5-9-5V7l9-5z" /><path d="M12 22V12" /></svg>
                 </div>
                 <div class="tier__price">$299</div>
-                <p class="tier__note">Complete product narrative engineered for Product Hunt launch day.</p>
+                <p class="tier__note" data-i18n="pricing.t2.note">Complete product narrative engineered for Product Hunt launch day.</p>
                 <ul class="tier__list">
-                  <li><span>45 to 60 seconds in 16:9 and 1:1</span></li>
-                  <li><span>Combine up to 2 film models (e.g. 3D + Macro UI)</span></li>
-                  <li><span>Cleared score, custom foley &amp; optional voice</span></li>
-                  <li><span>2 revision rounds within 48 hours</span></li>
+                  <li><span data-i18n="pricing.t2.l1">45 to 60 seconds in 16:9 and 1:1</span></li>
+                  <li><span data-i18n="pricing.t2.l2">Combine up to 2 film models (e.g. 3D + Macro UI)</span></li>
+                  <li><span data-i18n="pricing.t2.l3">Cleared score, custom foley &amp; optional voice</span></li>
+                  <li><span data-i18n="pricing.t2.l4">2 revision rounds within 48 hours</span></li>
                 </ul>
               </div>
-              <a class="btn btn--primary" href="book.html?plan=Full+Launch+Film">Choose Full Launch Film</a>
+              <a class="btn btn--primary" href="book.html?plan=Full+Launch+Film" data-i18n="pricing.t2.cta">Choose Full Launch Film</a>
             </article>
 
             <article class="tier">
               <div class="tier__top">
                 <div class="tier__head">
-                  <h3 class="tier__name">Launch Bundle</h3>
+                  <h3 class="tier__name" data-i18n="pricing.t3.name">Launch Bundle</h3>
                   <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><polygon points="12 2 2 7 12 12 22 7 12 2" /><polyline points="2 17 12 22 22 17" /><polyline points="2 12 12 17 22 12" /></svg>
                 </div>
                 <div class="tier__price">$499</div>
-                <p class="tier__note">Flagship film plus a full week of social launch cuts.</p>
+                <p class="tier__note" data-i18n="pricing.t3.note">Flagship film plus a full week of social launch cuts.</p>
                 <ul class="tier__list">
-                  <li><span>60-second flagship film (all 4 models available)</span></li>
-                  <li><span>Three 15-second X, LinkedIn &amp; Reels cutdowns</span></li>
-                  <li><span>16:9, 1:1, 9:16 + clean textless master</span></li>
-                  <li><span>Priority 48h queue &amp; 2 revision rounds</span></li>
+                  <li><span data-i18n="pricing.t3.l1">60-second flagship film (all 4 models available)</span></li>
+                  <li><span data-i18n="pricing.t3.l2">Three 15-second X, LinkedIn &amp; Reels cutdowns</span></li>
+                  <li><span data-i18n="pricing.t3.l3">16:9, 1:1, 9:16 + clean textless master</span></li>
+                  <li><span data-i18n="pricing.t3.l4">Priority 48h queue &amp; 2 revision rounds</span></li>
                 </ul>
               </div>
-              <a class="btn" href="book.html?plan=Launch+Bundle">Choose Launch Bundle</a>
+              <a class="btn" href="book.html?plan=Launch+Bundle" data-i18n="pricing.t3.cta">Choose Launch Bundle</a>
             </article>
           </div>
-          <p class="pricing-foot">
+          <p class="pricing-foot" data-i18n="pricing.foot">
             PayPal invoice, Wise, or Contra escrow in USD. Standard studio rates ($349 / $599 / $999) apply once our first three public case studies ship.
           </p>
         </div>
@@ -128,92 +141,92 @@
       <section class="index-section reveal" aria-labelledby="pricing-matrix-heading">
         <div class="container">
           <div class="section-head">
-            <h2 id="pricing-matrix-heading" class="section-head__title">Compare every deliverable side by side</h2>
-            <p class="section-head__note">Every line item included in each package — no surprise add-ons for music licensing, sound design, or social aspect ratios.</p>
+            <h2 id="pricing-matrix-heading" class="section-head__title" data-i18n="pricing.matrix.title">Compare every deliverable side by side</h2>
+            <p class="section-head__note" data-i18n="pricing.matrix.note">Every line item included in each package — no surprise add-ons for music licensing, sound design, or social aspect ratios.</p>
           </div>
 
           <div class="table-scroll">
             <table class="compare-table">
               <thead>
                 <tr>
-                  <th>Deliverable / Spec</th>
-                  <th>Launch Teaser ($199)</th>
-                  <th class="is-featured">Full Launch Film ($299)</th>
-                  <th>Launch Bundle ($499)</th>
+                  <th data-i18n="pricing.tbl.h0">Deliverable / Spec</th>
+                  <th data-i18n="pricing.tbl.h1">Launch Teaser ($199)</th>
+                  <th class="is-featured" data-i18n="pricing.tbl.h2">Full Launch Film ($299)</th>
+                  <th data-i18n="pricing.tbl.h3">Launch Bundle ($499)</th>
                 </tr>
               </thead>
               <tbody>
                 <tr>
-                  <th>Master Runtime</th>
-                  <td>25 – 30 seconds</td>
-                  <td class="is-featured"><span class="compare-check">45 – 60 seconds</span></td>
-                  <td>60s flagship + 3 × 15s cuts</td>
+                  <th data-i18n="pricing.tbl.r1.k">Master Runtime</th>
+                  <td data-i18n="pricing.tbl.r1.v1">25 – 30 seconds</td>
+                  <td class="is-featured"><span class="compare-check" data-i18n="pricing.tbl.r1.v2">45 – 60 seconds</span></td>
+                  <td data-i18n="pricing.tbl.r1.v3">60s flagship + 3 × 15s cuts</td>
                 </tr>
                 <tr>
-                  <th>Aspect Ratios</th>
-                  <td>16:9 (1080p)</td>
-                  <td class="is-featured"><span class="compare-check">16:9 + 1:1 Square</span></td>
-                  <td>16:9 + 1:1 + 9:16 Vertical</td>
+                  <th data-i18n="pricing.tbl.r2.k">Aspect Ratios</th>
+                  <td data-i18n="pricing.tbl.r2.v1">16:9 (1080p)</td>
+                  <td class="is-featured"><span class="compare-check" data-i18n="pricing.tbl.r2.v2">16:9 + 1:1 Square</span></td>
+                  <td data-i18n="pricing.tbl.r2.v3">16:9 + 1:1 + 9:16 Vertical</td>
                 </tr>
                 <tr>
-                  <th>Film Models Included</th>
-                  <td>Any 1 model (01–04)</td>
-                  <td class="is-featured"><span class="compare-check">Hybrid up to 2 models</span></td>
-                  <td>Full custom blend (01–04)</td>
+                  <th data-i18n="pricing.tbl.r3.k">Film Models Included</th>
+                  <td data-i18n="pricing.tbl.r3.v1">Any 1 model (01–04)</td>
+                  <td class="is-featured"><span class="compare-check" data-i18n="pricing.tbl.r3.v2">Hybrid up to 2 models</span></td>
+                  <td data-i18n="pricing.tbl.r3.v3">Full custom blend (01–04)</td>
                 </tr>
                 <tr>
-                  <th>Real UI Micro-Interactions</th>
-                  <td>1 key hero interaction</td>
-                  <td class="is-featured"><span class="compare-check">3–4 deep UI workflow scenes</span></td>
-                  <td>4+ deep scenes + feature spotlights</td>
+                  <th data-i18n="pricing.tbl.r4.k">Real UI Micro-Interactions</th>
+                  <td data-i18n="pricing.tbl.r4.v1">1 key hero interaction</td>
+                  <td class="is-featured"><span class="compare-check" data-i18n="pricing.tbl.r4.v2">3–4 deep UI workflow scenes</span></td>
+                  <td data-i18n="pricing.tbl.r4.v3">4+ deep scenes + feature spotlights</td>
                 </tr>
                 <tr>
-                  <th>3D Hardware Choreography</th>
-                  <td>MacBook OR iPhone</td>
-                  <td class="is-featured"><span class="compare-check">MacBook + iPhone camera dive</span></td>
-                  <td>Full multi-device 3D suite</td>
+                  <th data-i18n="pricing.tbl.r5.k">3D Hardware Choreography</th>
+                  <td data-i18n="pricing.tbl.r5.v1">MacBook OR iPhone</td>
+                  <td class="is-featured"><span class="compare-check" data-i18n="pricing.tbl.r5.v2">MacBook + iPhone camera dive</span></td>
+                  <td data-i18n="pricing.tbl.r5.v3">Full multi-device 3D suite</td>
                 </tr>
                 <tr>
-                  <th>Script &amp; Visual Hook</th>
-                  <td>Included</td>
-                  <td class="is-featured"><span class="compare-check">Full narrative arc + beat sheet</span></td>
-                  <td>Flagship arc + 3 social hooks</td>
+                  <th data-i18n="pricing.tbl.r6.k">Script &amp; Visual Hook</th>
+                  <td data-i18n="pricing.tbl.r6.v1">Included</td>
+                  <td class="is-featured"><span class="compare-check" data-i18n="pricing.tbl.r6.v2">Full narrative arc + beat sheet</span></td>
+                  <td data-i18n="pricing.tbl.r6.v3">Flagship arc + 3 social hooks</td>
                 </tr>
                 <tr>
-                  <th>Music &amp; Custom Foley</th>
-                  <td>Cleared genre track + SFX</td>
-                  <td class="is-featured"><span class="compare-check">Cleared score + mechanical foley</span></td>
-                  <td>Custom multi-track stems + foley</td>
+                  <th data-i18n="pricing.tbl.r7.k">Music &amp; Custom Foley</th>
+                  <td data-i18n="pricing.tbl.r7.v1">Cleared genre track + SFX</td>
+                  <td class="is-featured"><span class="compare-check" data-i18n="pricing.tbl.r7.v2">Cleared score + mechanical foley</span></td>
+                  <td data-i18n="pricing.tbl.r7.v3">Custom multi-track stems + foley</td>
                 </tr>
                 <tr>
-                  <th>Voiceover Integration</th>
-                  <td>Kinetic type only</td>
-                  <td class="is-featured"><span class="compare-check">Optional (founder audio or studio VO)</span></td>
-                  <td>Optional (included in mix)</td>
+                  <th data-i18n="pricing.tbl.r8.k">Voiceover Integration</th>
+                  <td data-i18n="pricing.tbl.r8.v1">Kinetic type only</td>
+                  <td class="is-featured"><span class="compare-check" data-i18n="pricing.tbl.r8.v2">Optional (founder audio or studio VO)</span></td>
+                  <td data-i18n="pricing.tbl.r8.v3">Optional (included in mix)</td>
                 </tr>
                 <tr>
-                  <th>Clean Textless Master</th>
-                  <td>—</td>
-                  <td class="is-featured">—</td>
-                  <td><span class="compare-check">Included (easy localization/ads)</span></td>
+                  <th data-i18n="pricing.tbl.r9.k">Clean Textless Master</th>
+                  <td data-i18n="pricing.tbl.r9.v1">—</td>
+                  <td class="is-featured" data-i18n="pricing.tbl.r9.v2">—</td>
+                  <td><span class="compare-check" data-i18n="pricing.tbl.r9.v3">Included (easy localization/ads)</span></td>
                 </tr>
                 <tr>
-                  <th>Revision Rounds</th>
-                  <td>1 round</td>
-                  <td class="is-featured"><span class="compare-check">2 structured rounds</span></td>
-                  <td>2 priority rounds</td>
+                  <th data-i18n="pricing.tbl.r10.k">Revision Rounds</th>
+                  <td data-i18n="pricing.tbl.r10.v1">1 round</td>
+                  <td class="is-featured"><span class="compare-check" data-i18n="pricing.tbl.r10.v2">2 structured rounds</span></td>
+                  <td data-i18n="pricing.tbl.r10.v3">2 priority rounds</td>
                 </tr>
                 <tr>
-                  <th>Turnaround</th>
-                  <td>48 hours</td>
-                  <td class="is-featured"><span class="compare-check">48 hours</span></td>
-                  <td>Priority 48 hours</td>
+                  <th data-i18n="pricing.tbl.r11.k">Turnaround</th>
+                  <td data-i18n="pricing.tbl.r11.v1">48 hours</td>
+                  <td class="is-featured"><span class="compare-check" data-i18n="pricing.tbl.r11.v2">48 hours</span></td>
+                  <td data-i18n="pricing.tbl.r11.v3">Priority 48 hours</td>
                 </tr>
                 <tr>
-                  <th>Commercial Rights &amp; NDA</th>
-                  <td>Full worldwide rights</td>
-                  <td class="is-featured"><span class="compare-check">Full worldwide rights + NDA</span></td>
-                  <td>Full worldwide rights + NDA</td>
+                  <th data-i18n="pricing.tbl.r12.k">Commercial Rights &amp; NDA</th>
+                  <td data-i18n="pricing.tbl.r12.v1">Full worldwide rights</td>
+                  <td class="is-featured"><span class="compare-check" data-i18n="pricing.tbl.r12.v2">Full worldwide rights + NDA</span></td>
+                  <td data-i18n="pricing.tbl.r12.v3">Full worldwide rights + NDA</td>
                 </tr>
               </tbody>
             </table>
@@ -225,25 +238,25 @@
       <section class="process-section reveal" aria-labelledby="choose-heading">
         <div class="container">
           <div class="section-head">
-            <h2 id="choose-heading" class="section-head__title">Which tier should you pick?</h2>
-            <p class="section-head__note">Match your launch goal to the simplest tier — don't overbuy if you only need a single crisp teaser.</p>
+            <h2 id="choose-heading" class="section-head__title" data-i18n="pricing.choose.title">Which tier should you pick?</h2>
+            <p class="section-head__note" data-i18n="pricing.choose.note">Match your launch goal to the simplest tier — don't overbuy if you only need a single crisp teaser.</p>
           </div>
 
           <div class="process-grid">
             <article class="process-step">
-              <div class="process-step__meta"><span>$199</span><span>Teaser</span></div>
-              <h3 class="process-step__title">Pick Launch Teaser if...</h3>
-              <p class="process-step__body">You want one tight 25–30s loop for your landing-page hero or a pinned X post announcing a feature drop.</p>
+              <div class="process-step__meta"><span>$199</span><span data-i18n="pricing.c1.tag">Teaser</span></div>
+              <h3 class="process-step__title" data-i18n="pricing.c1.title">Pick Launch Teaser if...</h3>
+              <p class="process-step__body" data-i18n="pricing.c1.body">You want one tight 25–30s loop for your landing-page hero or a pinned X post announcing a feature drop.</p>
             </article>
             <article class="process-step">
-              <div class="process-step__meta"><span>$299</span><span>Most Popular</span></div>
-              <h3 class="process-step__title">Pick Full Launch Film if...</h3>
-              <p class="process-step__body">You're launching on Product Hunt or Show HN and need a complete problem → product proof → CTA story in both 16:9 and 1:1.</p>
+              <div class="process-step__meta"><span>$299</span><span data-i18n="pricing.c2.tag">Most Popular</span></div>
+              <h3 class="process-step__title" data-i18n="pricing.c2.title">Pick Full Launch Film if...</h3>
+              <p class="process-step__body" data-i18n="pricing.c2.body">You're launching on Product Hunt or Show HN and need a complete problem → product proof → CTA story in both 16:9 and 1:1.</p>
             </article>
             <article class="process-step">
-              <div class="process-step__meta"><span>$499</span><span>Campaign</span></div>
-              <h3 class="process-step__title">Pick Launch Bundle if...</h3>
-              <p class="process-step__body">You want a flagship launch film plus three 15-second vertical &amp; square clips to fuel an entire launch week across X, LinkedIn, and Reels.</p>
+              <div class="process-step__meta"><span>$499</span><span data-i18n="pricing.c3.tag">Campaign</span></div>
+              <h3 class="process-step__title" data-i18n="pricing.c3.title">Pick Launch Bundle if...</h3>
+              <p class="process-step__body" data-i18n="pricing.c3.body">You want a flagship launch film plus three 15-second vertical &amp; square clips to fuel an entire launch week across X, LinkedIn, and Reels.</p>
             </article>
           </div>
         </div>
@@ -252,12 +265,12 @@
       <section class="cta-band">
         <div class="container cta-band__inner">
           <div>
-            <h2 class="cta-band__title">Still deciding? Start with a free 10-second preview.</h2>
-            <p class="cta-band__sub">See your real product in motion first, then pick your package only if you love it.</p>
+            <h2 class="cta-band__title" data-i18n="pricing.cta.title">Still deciding? Start with a free 10-second preview.</h2>
+            <p class="cta-band__sub" data-i18n="pricing.cta.sub">See your real product in motion first, then pick your package only if you love it.</p>
           </div>
           <div class="cta-band__actions">
-            <a class="btn btn--primary" href="book.html?plan=Free+10-second+custom+teaser">Request Free 10s Preview →</a>
-            <a class="btn" href="faq.html">Read FAQ</a>
+            <a class="btn btn--primary" href="book.html?plan=Free+10-second+custom+teaser" data-i18n="pricing.cta.primary">Request Free 10s Preview →</a>
+            <a class="btn" href="faq.html" data-i18n="pricing.cta.secondary">Read FAQ</a>
           </div>
         </div>
       </section>
@@ -266,11 +279,12 @@
     <footer class="site-footer" style="padding-block: var(--space-xl);">
       <div class="container">
         <div class="colophon" style="margin-top: 0; border-top: 0; padding-top: 0;">
-          <span class="colophon__brand"><span>FrameShip Studio · Run by Andy · Working async worldwide</span></span>
+          <span class="colophon__brand"><span data-i18n="common.footer.brand">FrameShip Studio · Run by Andy · Working async worldwide</span></span>
           <span><a href="mailto:tamlokyan0204@gmail.com">tamlokyan0204@gmail.com</a></span>
         </div>
       </div>
     </footer>
+    <script src="i18n.js"></script>
     <script src="shared.js"></script>
   </body>
 </html>

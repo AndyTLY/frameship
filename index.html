@@ -25,7 +25,7 @@
     <link rel="preload" as="image" href="assets/cinema3d-poster.jpg" />
     <link rel="stylesheet" href="styles.css" />
   </head>
-  <body>
+  <body data-page="index">
     <header class="site-nav">
       <div class="container site-nav__inner">
         <a class="brand-lockup" href="index.html" aria-label="FrameShip home">
@@ -41,31 +41,44 @@
           <span class="wordmark">FrameShip</span>
         </a>
         <nav class="nav-links" aria-label="Primary">
-          <a class="nav-link" href="craft.html">3D Craft</a>
-          <a class="nav-link" href="work.html">Selected Films</a>
-          <a class="nav-link" href="process.html">48h Process</a>
-          <a class="nav-link" href="pricing.html">Pricing</a>
-          <a class="nav-link" href="faq.html">FAQ</a>
+          <a class="nav-link" href="craft.html" data-i18n="common.nav.craft">3D Craft</a>
+          <a class="nav-link" href="work.html" data-i18n="common.nav.work">Selected Films</a>
+          <a class="nav-link" href="process.html" data-i18n="common.nav.process">48h Process</a>
+          <a class="nav-link" href="pricing.html" data-i18n="common.nav.pricing">Pricing</a>
+          <a class="nav-link" href="faq.html" data-i18n="common.nav.faq">FAQ</a>
         </nav>
         <div class="nav-right">
-          <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-expanded="false" aria-controls="mobile-drawer">Menu</button>
+          <div class="lang-switch" role="group" aria-label="Language">
+            <button type="button" class="lang-switch__btn" data-lang-btn="en" title="English" aria-pressed="true">EN</button>
+            <button type="button" class="lang-switch__btn" data-lang-btn="zh-Hant" title="繁體中文" aria-pressed="false">繁</button>
+            <button type="button" class="lang-switch__btn" data-lang-btn="zh-Hans" title="简体中文" aria-pressed="false">简</button>
+          </div>
+          <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-expanded="false" aria-controls="mobile-drawer" data-i18n="common.nav.menu">Menu</button>
           <a class="btn btn--primary" href="book.html">
             <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
               <polygon points="6 4 20 12 6 20 6 4" />
             </svg>
-            <span>Book a film</span>
+            <span data-i18n="common.nav.book">Book a film</span>
           </a>
         </div>
       </div>
       <div class="mobile-drawer" id="mobile-drawer" hidden>
         <div class="container mobile-drawer__inner">
-          <a class="mobile-drawer__link" href="index.html" aria-current="page">Home</a>
-          <a class="mobile-drawer__link" href="craft.html">3D Craft</a>
-          <a class="mobile-drawer__link" href="work.html">Selected Films &amp; Models</a>
-          <a class="mobile-drawer__link" href="process.html">48h Process</a>
-          <a class="mobile-drawer__link" href="pricing.html">Pricing &amp; Comparison</a>
-          <a class="mobile-drawer__link" href="faq.html">FAQ &amp; Studio</a>
-          <a class="mobile-drawer__link" href="book.html">Book a Film / Free Preview</a>
+          <a class="mobile-drawer__link" href="index.html" aria-current="page" data-i18n="common.drawer.home">Home</a>
+          <a class="mobile-drawer__link" href="craft.html" data-i18n="common.drawer.craft">3D Craft</a>
+          <a class="mobile-drawer__link" href="work.html" data-i18n="common.drawer.work">Selected Films &amp; Models</a>
+          <a class="mobile-drawer__link" href="process.html" data-i18n="common.drawer.process">48h Process</a>
+          <a class="mobile-drawer__link" href="pricing.html" data-i18n="common.drawer.pricing">Pricing &amp; Comparison</a>
+          <a class="mobile-drawer__link" href="faq.html" data-i18n="common.drawer.faq">FAQ &amp; Studio</a>
+          <a class="mobile-drawer__link" href="book.html" data-i18n="common.drawer.book">Book a Film / Free Preview</a>
+          <div class="mobile-drawer__lang">
+            <span class="mobile-drawer__lang-label" data-i18n="common.drawer.langLabel">Language</span>
+            <div class="lang-switch" role="group" aria-label="Language">
+              <button type="button" class="lang-switch__btn" data-lang-btn="en" aria-pressed="true">EN</button>
+              <button type="button" class="lang-switch__btn" data-lang-btn="zh-Hant" aria-pressed="false">繁體中文</button>
+              <button type="button" class="lang-switch__btn" data-lang-btn="zh-Hans" aria-pressed="false">简体中文</button>
+            </div>
+          </div>
         </div>
       </div>
       <div class="scroll-bar" id="scroll-bar" aria-hidden="true"></div>
@@ -75,8 +88,8 @@
       <section class="hero" aria-labelledby="hero-heading">
         <div class="container hero__grid">
           <div class="hero__copy">
-            <h1 id="hero-heading" class="hero__title">Launch films in 48 hours</h1>
-            <p class="hero__lede">
+            <h1 id="hero-heading" class="hero__title" data-i18n="index.hero.title">Launch films in 48 hours</h1>
+            <p class="hero__lede" data-i18n="index.hero.lede">
               Four distinct launch-film models engineered from your real SaaS interface — 3D hardware, live UI micro-interactions, Swiss data motion, and mobile social cuts.
             </p>
             <div class="hero__actions">
@@ -84,13 +97,13 @@
                 <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
                   <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" />
                 </svg>
-                <span>Request free 10s preview</span>
+                <span data-i18n="index.hero.ctaPrimary">Request free 10s preview</span>
               </a>
               <button type="button" class="btn" id="open-theater-btn">
                 <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
                   <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" />
                 </svg>
-                <span>Watch full screen</span>
+                <span data-i18n="index.hero.ctaSecondary">Watch full screen</span>
               </button>
             </div>
           </div>
@@ -114,7 +127,7 @@
                   <rect x="2" y="4" width="20" height="16" rx="1" />
                   <polygon points="10 9 16 12 10 15 10 9" />
                 </svg>
-                <span>FrameShip v4 flagship reel, 20 seconds</span>
+                <span data-i18n="index.hero.caption">FrameShip v4 flagship reel, 20 seconds</span>
               </span>
               <div class="reel-controls">
                 <button type="button" class="btn btn--quiet" id="hero-toggle-play">
@@ -132,16 +145,16 @@
       <div class="chapter-band" role="group" aria-label="Jump to showreel scene">
         <div class="container chapter-grid">
           <button type="button" class="chapter-btn" data-seek="0.95" aria-pressed="true">
-            <span>Before → Offer Hook</span>
+            <span data-i18n="index.chapter.0">Before → Offer Hook</span>
           </button>
           <button type="button" class="chapter-btn" data-seek="3.2" aria-pressed="false">
-            <span>3D MacBook Dive</span>
+            <span data-i18n="index.chapter.1">3D MacBook Dive</span>
           </button>
           <button type="button" class="chapter-btn" data-seek="6.2" aria-pressed="false">
-            <span>Macro UI &amp; Formats</span>
+            <span data-i18n="index.chapter.2">Macro UI &amp; Formats</span>
           </button>
           <button type="button" class="chapter-btn" data-seek="11.2" aria-pressed="false">
-            <span>iPhone &amp; Offer Cuts</span>
+            <span data-i18n="index.chapter.3">iPhone &amp; Offer Cuts</span>
           </button>
         </div>
       </div>
@@ -150,8 +163,8 @@
       <section class="case-section reveal" aria-labelledby="models-preview-heading">
         <div class="container">
           <div class="section-head">
-            <h2 id="models-preview-heading" class="section-head__title">Four distinct film models — zero recycled templates</h2>
-            <p class="section-head__note">
+            <h2 id="models-preview-heading" class="section-head__title" data-i18n="index.models.title">Four distinct film models — zero recycled templates</h2>
+            <p class="section-head__note" data-i18n="index.models.note">
               Every product deserves its own visual grammar and soundtrack. Explore all four studio models and compare them side by side.
             </p>
           </div>
@@ -163,11 +176,11 @@
               </div>
               <div class="model-card__body">
                 <div class="model-card__top">
-                  <span class="model-card__id">Model 01 · 3D Hardware Cinema</span>
-                  <span class="model-card__runtime">20s · Electronic Anthem</span>
+                  <span class="model-card__id" data-i18n="index.m1.id">Model 01 · 3D Hardware Cinema</span>
+                  <span class="model-card__runtime" data-i18n="index.m1.runtime">20s · Electronic Anthem</span>
                 </div>
-                <h3 class="model-card__title">FrameShip v4 Showreel</h3>
-                <p class="model-card__desc">Sunlit 3D MacBook dive, liquid-silk Titanium iPhone, and 0.76s acceleration cuts for flagship launches.</p>
+                <h3 class="model-card__title" data-i18n="index.m1.title">FrameShip v4 Showreel</h3>
+                <p class="model-card__desc" data-i18n="index.m1.desc">Sunlit 3D MacBook dive, liquid-silk Titanium iPhone, and 0.76s acceleration cuts for flagship launches.</p>
               </div>
             </article>
 
@@ -177,11 +190,11 @@
               </div>
               <div class="model-card__body">
                 <div class="model-card__top">
-                  <span class="model-card__id">Model 02 · Interactive UI Narrative</span>
-                  <span class="model-card__runtime">28s · Analog Synthwave</span>
+                  <span class="model-card__id" data-i18n="index.m2.id">Model 02 · Interactive UI Narrative</span>
+                  <span class="model-card__runtime" data-i18n="index.m2.runtime">28s · Analog Synthwave</span>
                 </div>
-                <h3 class="model-card__title">Kinetix DevOps Film</h3>
-                <p class="model-card__desc">Dark developer workflow: incident alert → trace waterfall → live code diff patch → recovery telemetry.</p>
+                <h3 class="model-card__title" data-i18n="index.m2.title">Kinetix DevOps Film</h3>
+                <p class="model-card__desc" data-i18n="index.m2.desc">Dark developer workflow: incident alert → trace waterfall → live code diff patch → recovery telemetry.</p>
               </div>
             </article>
 
@@ -191,11 +204,11 @@
               </div>
               <div class="model-card__body">
                 <div class="model-card__top">
-                  <span class="model-card__id">Model 03 · Editorial Kinetic &amp; Data</span>
-                  <span class="model-card__runtime">18s · Dry 808 Percussion</span>
+                  <span class="model-card__id" data-i18n="index.m3.id">Model 03 · Editorial Kinetic &amp; Data</span>
+                  <span class="model-card__runtime" data-i18n="index.m3.runtime">18s · Dry 808 Percussion</span>
                 </div>
-                <h3 class="model-card__title">VaultMesh Security Film</h3>
-                <p class="model-card__desc">Swiss porcelain grid, live Zero-Trust network topology, latency drop curve, and 3-line SDK proof.</p>
+                <h3 class="model-card__title" data-i18n="index.m3.title">VaultMesh Security Film</h3>
+                <p class="model-card__desc" data-i18n="index.m3.desc">Swiss porcelain grid, live Zero-Trust network topology, latency drop curve, and 3-line SDK proof.</p>
               </div>
             </article>
 
@@ -205,18 +218,18 @@
               </div>
               <div class="model-card__body">
                 <div class="model-card__top">
-                  <span class="model-card__id">Model 04 · Mobile-First Social Story</span>
-                  <span class="model-card__runtime">16s · Minimal Rhodes House</span>
+                  <span class="model-card__id" data-i18n="index.m4.id">Model 04 · Mobile-First Social Story</span>
+                  <span class="model-card__runtime" data-i18n="index.m4.runtime">16s · Minimal Rhodes House</span>
                 </div>
-                <h3 class="model-card__title">LumaEvent Mobile Film</h3>
-                <p class="model-card__desc">Warm cream palette, sunlit 3D Titanium iPhone with live photo cascade &amp; selfie-match toast for consumer apps.</p>
+                <h3 class="model-card__title" data-i18n="index.m4.title">LumaEvent Mobile Film</h3>
+                <p class="model-card__desc" data-i18n="index.m4.desc">Warm cream palette, sunlit 3D Titanium iPhone with live photo cascade &amp; selfie-match toast for consumer apps.</p>
               </div>
             </article>
           </div>
 
           <div style="margin-top: var(--space-xl); display: flex; flex-wrap: wrap; gap: var(--space-md);">
-            <a class="btn btn--primary" href="work.html">Compare all 4 film models →</a>
-            <a class="btn" href="pricing.html">Compare $199 / $299 / $499 packages</a>
+            <a class="btn btn--primary" href="work.html" data-i18n="index.models.ctaWork">Compare all 4 film models →</a>
+            <a class="btn" href="pricing.html" data-i18n="index.models.ctaPricing">Compare $199 / $299 / $499 packages</a>
           </div>
         </div>
       </section>
@@ -225,8 +238,8 @@
       <section class="index-section reveal" aria-labelledby="hub-heading">
         <div class="container">
           <div class="section-head">
-            <h2 id="hub-heading" class="section-head__title">Explore the studio</h2>
-            <p class="section-head__note">
+            <h2 id="hub-heading" class="section-head__title" data-i18n="index.hub.title">Explore the studio</h2>
+            <p class="section-head__note" data-i18n="index.hub.note">
               Every part of how FrameShip works has its own dedicated page — inspect the engineering, compare models, check exact turnaround hours, and review every deliverable before booking.
             </p>
           </div>
@@ -234,38 +247,38 @@
           <div class="hub-grid">
             <a class="hub-card" href="craft.html">
               <div>
-                <div class="hub-card__num">Page 01 · Engineering</div>
-                <h3 class="hub-card__title">3D Craft &amp; Pipeline</h3>
-                <p class="hub-card__body">See how our code-driven WebGL + HTML motion pipeline compares against 3-week agencies, screen recorders, and AI video generators.</p>
+                <div class="hub-card__num" data-i18n="index.hub.c1.num">Page 01 · Engineering</div>
+                <h3 class="hub-card__title" data-i18n="index.hub.c1.title">3D Craft &amp; Pipeline</h3>
+                <p class="hub-card__body" data-i18n="index.hub.c1.body">See how our code-driven WebGL + HTML motion pipeline compares against 3-week agencies, screen recorders, and AI video generators.</p>
               </div>
-              <span class="hub-card__cta">Read 3D Craft →</span>
+              <span class="hub-card__cta" data-i18n="index.hub.c1.cta">Read 3D Craft →</span>
             </a>
 
             <a class="hub-card" href="work.html">
               <div>
-                <div class="hub-card__num">Page 02 · Portfolio</div>
-                <h3 class="hub-card__title">Selected Films &amp; Model Matrix</h3>
-                <p class="hub-card__body">Watch all four distinct film models with separate original soundtracks and compare pacing, visual grammar, and ideal product fit.</p>
+                <div class="hub-card__num" data-i18n="index.hub.c2.num">Page 02 · Portfolio</div>
+                <h3 class="hub-card__title" data-i18n="index.hub.c2.title">Selected Films &amp; Model Matrix</h3>
+                <p class="hub-card__body" data-i18n="index.hub.c2.body">Watch all four distinct film models with separate original soundtracks and compare pacing, visual grammar, and ideal product fit.</p>
               </div>
-              <span class="hub-card__cta">Explore Selected Films →</span>
+              <span class="hub-card__cta" data-i18n="index.hub.c2.cta">Explore Selected Films →</span>
             </a>
 
             <a class="hub-card" href="process.html">
               <div>
-                <div class="hub-card__num">Page 03 · Workflow</div>
-                <h3 class="hub-card__title">48-Hour Async Process</h3>
-                <p class="hub-card__body">Hour-by-hour delivery schedule from brief to master, what you need to send (2 minutes), revision protocol, and NDA confidentiality.</p>
+                <div class="hub-card__num" data-i18n="index.hub.c3.num">Page 03 · Workflow</div>
+                <h3 class="hub-card__title" data-i18n="index.hub.c3.title">48-Hour Async Process</h3>
+                <p class="hub-card__body" data-i18n="index.hub.c3.body">Hour-by-hour delivery schedule from brief to master, what you need to send (2 minutes), revision protocol, and NDA confidentiality.</p>
               </div>
-              <span class="hub-card__cta">View 48h Process →</span>
+              <span class="hub-card__cta" data-i18n="index.hub.c3.cta">View 48h Process →</span>
             </a>
 
             <a class="hub-card" href="pricing.html">
               <div>
-                <div class="hub-card__num">Page 04 · Packages</div>
-                <h3 class="hub-card__title">Pricing &amp; 12-Point Comparison</h3>
-                <p class="hub-card__body">Transparent founding client flat rates ($199 / $299 / $499) with a full side-by-side matrix of formats, revisions, sound, and rights.</p>
+                <div class="hub-card__num" data-i18n="index.hub.c4.num">Page 04 · Packages</div>
+                <h3 class="hub-card__title" data-i18n="index.hub.c4.title">Pricing &amp; 12-Point Comparison</h3>
+                <p class="hub-card__body" data-i18n="index.hub.c4.body">Transparent founding client flat rates ($199 / $299 / $499) with a full side-by-side matrix of formats, revisions, sound, and rights.</p>
               </div>
-              <span class="hub-card__cta">Compare Pricing →</span>
+              <span class="hub-card__cta" data-i18n="index.hub.c4.cta">Compare Pricing →</span>
             </a>
           </div>
         </div>
@@ -274,12 +287,12 @@
       <section class="cta-band">
         <div class="container cta-band__inner">
           <div>
-            <h2 class="cta-band__title">Want a free 10-second preview first?</h2>
-            <p class="cta-band__sub">Drop your URL and we cut a custom 3D teaser from your live interface before you commit.</p>
+            <h2 class="cta-band__title" data-i18n="index.cta.title">Want a free 10-second preview first?</h2>
+            <p class="cta-band__sub" data-i18n="index.cta.sub">Drop your URL and we cut a custom 3D teaser from your live interface before you commit.</p>
           </div>
           <div class="cta-band__actions">
-            <a class="btn btn--primary" href="book.html?plan=Free+10-second+custom+teaser">Request Free Preview</a>
-            <a class="btn" href="faq.html">Read FAQ &amp; Studio Note</a>
+            <a class="btn btn--primary" href="book.html?plan=Free+10-second+custom+teaser" data-i18n="index.cta.primary">Request Free Preview</a>
+            <a class="btn" href="faq.html" data-i18n="index.cta.secondary">Read FAQ &amp; Studio Note</a>
           </div>
         </div>
       </section>
@@ -293,7 +306,7 @@
               <path d="M10 22V10H22M42 10H54V22M54 42V54H42M22 54H10V42" stroke="currentColor" stroke-width="5" stroke-linecap="square" />
               <path d="M25 20L45 32L25 44V20Z" fill="var(--color-accent)" />
             </svg>
-            <span>FrameShip Studio · Run by Andy · Working async worldwide</span>
+            <span data-i18n="common.footer.brand">FrameShip Studio · Run by Andy · Working async worldwide</span>
           </span>
           <span><a href="mailto:tamlokyan0204@gmail.com">tamlokyan0204@gmail.com</a></span>
         </div>
@@ -302,12 +315,13 @@
 
     <dialog class="theater-dialog" id="theater-dialog" aria-labelledby="theater-title">
       <div class="theater-dialog__bar">
-        <h3 id="theater-title" class="theater-dialog__title">FrameShip v4 Flagship Showreel</h3>
-        <button type="button" class="btn btn--quiet" id="close-theater-btn">Close</button>
+        <h3 id="theater-title" class="theater-dialog__title" data-i18n="index.theater.title">FrameShip v4 Flagship Showreel</h3>
+        <button type="button" class="btn btn--quiet" id="close-theater-btn" data-i18n="index.theater.close">Close</button>
       </div>
       <video id="theater-video" src="assets/cinema3d-reel.mp4" poster="assets/cinema3d-poster.jpg" controls playsinline></video>
     </dialog>
 
+    <script src="i18n.js"></script>
     <script src="shared.js"></script>
     <script>
       const heroVideo = document.getElementById("hero-reel");
@@ -316,15 +330,33 @@
       const muteBtn = document.getElementById("hero-toggle-mute");
       const muteLabel = document.getElementById("hero-mute-label");
 
+      function syncMediaLabels() {
+        const t = window.FrameShipI18n ? window.FrameShipI18n.t : (k) => k;
+        if (heroVideo && playLabel) {
+          playLabel.textContent = heroVideo.paused ? t("common.js.play") : t("common.js.pause");
+        }
+        if (heroVideo && muteLabel) {
+          muteLabel.textContent = heroVideo.muted ? t("common.js.soundOn") : t("common.js.mute");
+        }
+      }
+
+      if (window.FrameShipI18n) {
+        window.FrameShipI18n.onChange(syncMediaLabels);
+      }
+
       if (heroVideo && playBtn && muteBtn) {
         playBtn.addEventListener("click", () => {
-          if (heroVideo.paused) { heroVideo.play(); playLabel.textContent = "Pause"; }
-          else { heroVideo.pause(); playLabel.textContent = "Play"; }
+          if (heroVideo.paused) heroVideo.play().catch(() => {});
+          else heroVideo.pause();
+          syncMediaLabels();
         });
         muteBtn.addEventListener("click", () => {
           heroVideo.muted = !heroVideo.muted;
-          muteLabel.textContent = heroVideo.muted ? "Sound on" : "Mute";
+          syncMediaLabels();
         });
+        heroVideo.addEventListener("play", syncMediaLabels);
+        heroVideo.addEventListener("pause", syncMediaLabels);
+        syncMediaLabels();
       }
 
       const theaterDialog = document.getElementById("theater-dialog");
@@ -355,7 +387,7 @@
           if (heroVideo) {
             heroVideo.currentTime = parseFloat(btn.dataset.seek || "0");
             heroVideo.play().catch(() => {});
-            if (playLabel) playLabel.textContent = "Pause";
+            syncMediaLabels();
           }
         });
       });

@@ -11,7 +11,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Extra+Condensed:wght@200;400&family=Barlow:wght@300;400&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="styles.css" />
   </head>
-  <body>
+  <body data-page="faq">
     <header class="site-nav">
       <div class="container site-nav__inner">
         <a class="brand-lockup" href="index.html" aria-label="FrameShip home">
@@ -24,26 +24,39 @@
           <span class="wordmark">FrameShip</span>
         </a>
         <nav class="nav-links" aria-label="Primary">
-          <a class="nav-link" href="craft.html">3D Craft</a>
-          <a class="nav-link" href="work.html">Selected Films</a>
-          <a class="nav-link" href="process.html">48h Process</a>
-          <a class="nav-link" href="pricing.html">Pricing</a>
-          <a class="nav-link" href="faq.html" aria-current="page">FAQ</a>
+          <a class="nav-link" href="craft.html" data-i18n="common.nav.craft">3D Craft</a>
+          <a class="nav-link" href="work.html" data-i18n="common.nav.work">Selected Films</a>
+          <a class="nav-link" href="process.html" data-i18n="common.nav.process">48h Process</a>
+          <a class="nav-link" href="pricing.html" data-i18n="common.nav.pricing">Pricing</a>
+          <a class="nav-link" href="faq.html" aria-current="page" data-i18n="common.nav.faq">FAQ</a>
         </nav>
         <div class="nav-right">
-          <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-expanded="false" aria-controls="mobile-drawer">Menu</button>
-          <a class="btn btn--primary" href="book.html"><span>Book a film</span></a>
+          <div class="lang-switch" role="group" aria-label="Language">
+            <button type="button" class="lang-switch__btn" data-lang-btn="en" title="English" aria-pressed="true">EN</button>
+            <button type="button" class="lang-switch__btn" data-lang-btn="zh-Hant" title="繁體中文" aria-pressed="false">繁</button>
+            <button type="button" class="lang-switch__btn" data-lang-btn="zh-Hans" title="简体中文" aria-pressed="false">简</button>
+          </div>
+          <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-expanded="false" aria-controls="mobile-drawer" data-i18n="common.nav.menu">Menu</button>
+          <a class="btn btn--primary" href="book.html"><span data-i18n="common.nav.book">Book a film</span></a>
         </div>
       </div>
       <div class="mobile-drawer" id="mobile-drawer" hidden>
         <div class="container mobile-drawer__inner">
-          <a class="mobile-drawer__link" href="index.html">Home</a>
-          <a class="mobile-drawer__link" href="craft.html">3D Craft</a>
-          <a class="mobile-drawer__link" href="work.html">Selected Films &amp; Models</a>
-          <a class="mobile-drawer__link" href="process.html">48h Process</a>
-          <a class="mobile-drawer__link" href="pricing.html">Pricing &amp; Comparison</a>
-          <a class="mobile-drawer__link" href="faq.html" aria-current="page">FAQ &amp; Studio</a>
-          <a class="mobile-drawer__link" href="book.html">Book a Film / Free Preview</a>
+          <a class="mobile-drawer__link" href="index.html" data-i18n="common.drawer.home">Home</a>
+          <a class="mobile-drawer__link" href="craft.html" data-i18n="common.drawer.craft">3D Craft</a>
+          <a class="mobile-drawer__link" href="work.html" data-i18n="common.drawer.work">Selected Films &amp; Models</a>
+          <a class="mobile-drawer__link" href="process.html" data-i18n="common.drawer.process">48h Process</a>
+          <a class="mobile-drawer__link" href="pricing.html" data-i18n="common.drawer.pricing">Pricing &amp; Comparison</a>
+          <a class="mobile-drawer__link" href="faq.html" aria-current="page" data-i18n="common.drawer.faq">FAQ &amp; Studio</a>
+          <a class="mobile-drawer__link" href="book.html" data-i18n="common.drawer.book">Book a Film / Free Preview</a>
+          <div class="mobile-drawer__lang">
+            <span class="mobile-drawer__lang-label" data-i18n="common.drawer.langLabel">Language</span>
+            <div class="lang-switch" role="group" aria-label="Language">
+              <button type="button" class="lang-switch__btn" data-lang-btn="en" aria-pressed="true">EN</button>
+              <button type="button" class="lang-switch__btn" data-lang-btn="zh-Hant" aria-pressed="false">繁體中文</button>
+              <button type="button" class="lang-switch__btn" data-lang-btn="zh-Hans" aria-pressed="false">简体中文</button>
+            </div>
+          </div>
         </div>
       </div>
       <div class="scroll-bar" id="scroll-bar" aria-hidden="true"></div>
@@ -52,9 +65,9 @@
     <main>
       <section class="page-hero">
         <div class="container">
-          <div class="page-hero__kicker">05 · Questions &amp; Studio</div>
-          <h1 class="page-hero__title">Straight answers before you book</h1>
-          <p class="page-hero__lede">
+          <div class="page-hero__kicker" data-i18n="faq.hero.kicker">05 · Questions &amp; Studio</div>
+          <h1 class="page-hero__title" data-i18n="faq.hero.title">Straight answers before you book</h1>
+          <p class="page-hero__lede" data-i18n="faq.hero.lede">
             Everything founders ask about free previews, creative customization, payment protection, music licensing, and who is actually animating your film.
           </p>
         </div>
@@ -63,54 +76,54 @@
       <section class="case-section">
         <div class="container">
           <div class="section-head">
-            <h2 class="section-head__title">Getting started &amp; creative</h2>
-            <p class="section-head__note">How we customize every film without recycled templates or bloated meetings.</p>
+            <h2 class="section-head__title" data-i18n="faq.g1.title">Getting started &amp; creative</h2>
+            <p class="section-head__note" data-i18n="faq.g1.note">How we customize every film without recycled templates or bloated meetings.</p>
           </div>
 
           <div class="faq-list">
             <details class="faq-item" open>
-              <summary>Can I see a sample built from my product before paying?</summary>
-              <p class="faq-item__body">Yes. Request a free 10-second custom preview on the booking page. We cut a bespoke teaser using your actual website and palette before you spend a dollar.</p>
+              <summary data-i18n="faq.q1.q">Can I see a sample built from my product before paying?</summary>
+              <p class="faq-item__body" data-i18n="faq.q1.a">Yes. Request a free 10-second custom preview on the booking page. We cut a bespoke teaser using your actual website and palette before you spend a dollar.</p>
             </details>
             <details class="faq-item">
-              <summary>Will my video look like a generic template used by other startups?</summary>
-              <p class="faq-item__body">No. We offer four completely separate film models (3D Hardware Cinema, Interactive UI Narrative, Editorial Kinetic Data, and Mobile-First Social) with distinct visual grammars and separate soundtrack genres tailored to your brand.</p>
+              <summary data-i18n="faq.q2.q">Will my video look like a generic template used by other startups?</summary>
+              <p class="faq-item__body" data-i18n="faq.q2.a">No. We offer four completely separate film models (3D Hardware Cinema, Interactive UI Narrative, Editorial Kinetic Data, and Mobile-First Social) with distinct visual grammars and separate soundtrack genres tailored to your brand.</p>
             </details>
             <details class="faq-item">
-              <summary>Do you need a discovery call or should I write the script myself?</summary>
-              <p class="faq-item__body">Zero meetings required. Just drop your product link and 2–3 points you want to highlight. We write the tight launch script and visual beat sheet for your approval within 6 hours.</p>
+              <summary data-i18n="faq.q3.q">Do you need a discovery call or should I write the script myself?</summary>
+              <p class="faq-item__body" data-i18n="faq.q3.a">Zero meetings required. Just drop your product link and 2–3 points you want to highlight. We write the tight launch script and visual beat sheet for your approval within 6 hours.</p>
             </details>
             <details class="faq-item">
-              <summary>Do I need a voiceover, or do silent/music-driven films convert better?</summary>
-              <p class="faq-item__body">Most Product Hunt and X launch videos autoplay muted first, so we design every film to read crystal-clear with kinetic typography, real UI motion, and tactile sound. If you prefer voiceover on the $299+ tiers, you can send a founder recording or request a studio voice.</p>
+              <summary data-i18n="faq.q4.q">Do I need a voiceover, or do silent/music-driven films convert better?</summary>
+              <p class="faq-item__body" data-i18n="faq.q4.a">Most Product Hunt and X launch videos autoplay muted first, so we design every film to read crystal-clear with kinetic typography, real UI motion, and tactile sound. If you prefer voiceover on the $299+ tiers, you can send a founder recording or request a studio voice.</p>
             </details>
             <details class="faq-item">
-              <summary>What if my product UI isn't public yet or is still in Figma?</summary>
-              <p class="faq-item__body">Staging URLs, Figma frames, or clean desktop/mobile screenshots work smoothly. We sign NDAs on request and keep pre-launch builds strictly private until launch day.</p>
+              <summary data-i18n="faq.q5.q">What if my product UI isn't public yet or is still in Figma?</summary>
+              <p class="faq-item__body" data-i18n="faq.q5.a">Staging URLs, Figma frames, or clean desktop/mobile screenshots work smoothly. We sign NDAs on request and keep pre-launch builds strictly private until launch day.</p>
             </details>
           </div>
 
           <div class="section-head" style="margin-top: var(--space-3xl);">
-            <h2 class="section-head__title">Payment, revisions &amp; rights</h2>
-            <p class="section-head__note">Simple milestone protection and full worldwide commercial ownership.</p>
+            <h2 class="section-head__title" data-i18n="faq.g2.title">Payment, revisions &amp; rights</h2>
+            <p class="section-head__note" data-i18n="faq.g2.note">Simple milestone protection and full worldwide commercial ownership.</p>
           </div>
 
           <div class="faq-list">
             <details class="faq-item">
-              <summary>How does payment and buyer protection work?</summary>
-              <p class="faq-item__body">50% upfront to kick off via PayPal invoice, Wise, or Contra escrow in USD. You review the full 1080p watermarked cut within 24 hours and only pay the remaining 50% after your revisions are approved.</p>
+              <summary data-i18n="faq.q6.q">How does payment and buyer protection work?</summary>
+              <p class="faq-item__body" data-i18n="faq.q6.a">50% upfront to kick off via PayPal invoice, Wise, or Contra escrow in USD. You review the full 1080p watermarked cut within 24 hours and only pay the remaining 50% after your revisions are approved.</p>
             </details>
             <details class="faq-item">
-              <summary>How do revision rounds work?</summary>
-              <p class="faq-item__body">Send timestamped feedback (copy tweaks, pacing adjustments, metric updates, or color refinements). Launch Teaser includes 1 round; Full Launch Film and Launch Bundle include 2 structured rounds inside the 48-hour delivery window.</p>
+              <summary data-i18n="faq.q7.q">How do revision rounds work?</summary>
+              <p class="faq-item__body" data-i18n="faq.q7.a">Send timestamped feedback (copy tweaks, pacing adjustments, metric updates, or color refinements). Launch Teaser includes 1 round; Full Launch Film and Launch Bundle include 2 structured rounds inside the 48-hour delivery window.</p>
             </details>
             <details class="faq-item">
-              <summary>Are the music and sound effects safe for commercial ads and YouTube?</summary>
-              <p class="faq-item__body">Yes. Every soundtrack and tactile SFX layer is commercially cleared (CC0 public domain or properly licensed), so you can run paid social ads, upload to YouTube, and embed on your homepage with zero copyright claims.</p>
+              <summary data-i18n="faq.q8.q">Are the music and sound effects safe for commercial ads and YouTube?</summary>
+              <p class="faq-item__body" data-i18n="faq.q8.a">Yes. Every soundtrack and tactile SFX layer is commercially cleared (CC0 public domain or properly licensed), so you can run paid social ads, upload to YouTube, and embed on your homepage with zero copyright claims.</p>
             </details>
             <details class="faq-item">
-              <summary>Why are founding client rates $199–$499 instead of $3,000+?</summary>
-              <p class="faq-item__body">Two honest reasons: our code-driven WebGL pipeline cuts production time from 3 weeks to 48 hours, and we're currently offering introductory founding rates while shipping our first three public client case studies.</p>
+              <summary data-i18n="faq.q9.q">Why are founding client rates $199–$499 instead of $3,000+?</summary>
+              <p class="faq-item__body" data-i18n="faq.q9.a">Two honest reasons: our code-driven WebGL pipeline cuts production time from 3 weeks to 48 hours, and we're currently offering introductory founding rates while shipping our first three public client case studies.</p>
             </details>
           </div>
         </div>
@@ -119,29 +132,29 @@
       <section id="about" class="about-section reveal" aria-labelledby="about-heading">
         <div class="container">
           <div class="section-head">
-            <h2 id="about-heading" class="section-head__title">Behind FrameShip</h2>
-            <p class="section-head__note">An independent studio built for founders who ship fast — direct with the maker, zero agency layers.</p>
+            <h2 id="about-heading" class="section-head__title" data-i18n="faq.about.title">Behind FrameShip</h2>
+            <p class="section-head__note" data-i18n="faq.about.note">An independent studio built for founders who ship fast — direct with the maker, zero agency layers.</p>
           </div>
 
           <div class="about-grid">
             <div class="about-copy">
-              <p>FrameShip is an independent launch-film studio run by Andy, focused exclusively on SaaS, AI, and developer tools.</p>
-              <p>Every film is engineered directly from your live interface using WebGL 3D and code-driven motion — sharper typography, tighter pacing, and 48-hour delivery without three-week agency retainers.</p>
-              <p>You communicate directly over email with the person animating and cutting your film, from first preview to launch-day masters.</p>
+              <p data-i18n="faq.about.p1">FrameShip is an independent launch-film studio run by Andy, focused exclusively on SaaS, AI, and developer tools.</p>
+              <p data-i18n="faq.about.p2">Every film is engineered directly from your live interface using WebGL 3D and code-driven motion — sharper typography, tighter pacing, and 48-hour delivery without three-week agency retainers.</p>
+              <p data-i18n="faq.about.p3">You communicate directly over email with the person animating and cutting your film, from first preview to launch-day masters.</p>
             </div>
 
             <dl class="about-facts">
               <div class="about-facts__row">
-                <dt class="about-facts__label">Maker</dt>
-                <dd class="about-facts__val">Andy · Direct with founder</dd>
+                <dt class="about-facts__label" data-i18n="faq.about.f1.k">Maker</dt>
+                <dd class="about-facts__val" data-i18n="faq.about.f1.v">Andy · Direct with founder</dd>
               </div>
               <div class="about-facts__row">
-                <dt class="about-facts__label">Craft</dt>
-                <dd class="about-facts__val">Code-driven 3D &amp; real UI</dd>
+                <dt class="about-facts__label" data-i18n="faq.about.f2.k">Craft</dt>
+                <dd class="about-facts__val" data-i18n="faq.about.f2.v">Code-driven 3D &amp; real UI</dd>
               </div>
               <div class="about-facts__row">
-                <dt class="about-facts__label">Workflow</dt>
-                <dd class="about-facts__val">Working async worldwide</dd>
+                <dt class="about-facts__label" data-i18n="faq.about.f3.k">Workflow</dt>
+                <dd class="about-facts__val" data-i18n="faq.about.f3.v">Working async worldwide</dd>
               </div>
             </dl>
           </div>
@@ -151,12 +164,12 @@
       <section class="cta-band">
         <div class="container cta-band__inner">
           <div>
-            <h2 class="cta-band__title">Have a specific question about your launch?</h2>
-            <p class="cta-band__sub">Drop your URL and question directly — Andy replies within 12 hours.</p>
+            <h2 class="cta-band__title" data-i18n="faq.cta.title">Have a specific question about your launch?</h2>
+            <p class="cta-band__sub" data-i18n="faq.cta.sub">Drop your URL and question directly — Andy replies within 12 hours.</p>
           </div>
           <div class="cta-band__actions">
-            <a class="btn btn--primary" href="book.html">Send Brief / Request Preview →</a>
-            <a class="btn" href="work.html">Watch All 4 Models</a>
+            <a class="btn btn--primary" href="book.html" data-i18n="faq.cta.primary">Send Brief / Request Preview →</a>
+            <a class="btn" href="work.html" data-i18n="faq.cta.secondary">Watch All 4 Models</a>
           </div>
         </div>
       </section>
@@ -165,11 +178,12 @@
     <footer class="site-footer" style="padding-block: var(--space-xl);">
       <div class="container">
         <div class="colophon" style="margin-top: 0; border-top: 0; padding-top: 0;">
-          <span class="colophon__brand"><span>FrameShip Studio · Run by Andy · Working async worldwide</span></span>
+          <span class="colophon__brand"><span data-i18n="common.footer.brand">FrameShip Studio · Run by Andy · Working async worldwide</span></span>
           <span><a href="mailto:tamlokyan0204@gmail.com">tamlokyan0204@gmail.com</a></span>
         </div>
       </div>
     </footer>
+    <script src="i18n.js"></script>
     <script src="shared.js"></script>
   </body>
 </html>

@@ -11,7 +11,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Extra+Condensed:wght@200;400&family=Barlow:wght@300;400&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="styles.css" />
   </head>
-  <body>
+  <body data-page="book">
     <header class="site-nav">
       <div class="container site-nav__inner">
         <a class="brand-lockup" href="index.html" aria-label="FrameShip home">
@@ -24,26 +24,39 @@
           <span class="wordmark">FrameShip</span>
         </a>
         <nav class="nav-links" aria-label="Primary">
-          <a class="nav-link" href="craft.html">3D Craft</a>
-          <a class="nav-link" href="work.html">Selected Films</a>
-          <a class="nav-link" href="process.html">48h Process</a>
-          <a class="nav-link" href="pricing.html">Pricing</a>
-          <a class="nav-link" href="faq.html">FAQ</a>
+          <a class="nav-link" href="craft.html" data-i18n="common.nav.craft">3D Craft</a>
+          <a class="nav-link" href="work.html" data-i18n="common.nav.work">Selected Films</a>
+          <a class="nav-link" href="process.html" data-i18n="common.nav.process">48h Process</a>
+          <a class="nav-link" href="pricing.html" data-i18n="common.nav.pricing">Pricing</a>
+          <a class="nav-link" href="faq.html" data-i18n="common.nav.faq">FAQ</a>
         </nav>
         <div class="nav-right">
-          <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-expanded="false" aria-controls="mobile-drawer">Menu</button>
-          <a class="btn btn--primary" href="book.html" aria-current="page"><span>Book a film</span></a>
+          <div class="lang-switch" role="group" aria-label="Language">
+            <button type="button" class="lang-switch__btn" data-lang-btn="en" title="English" aria-pressed="true">EN</button>
+            <button type="button" class="lang-switch__btn" data-lang-btn="zh-Hant" title="繁體中文" aria-pressed="false">繁</button>
+            <button type="button" class="lang-switch__btn" data-lang-btn="zh-Hans" title="简体中文" aria-pressed="false">简</button>
+          </div>
+          <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-expanded="false" aria-controls="mobile-drawer" data-i18n="common.nav.menu">Menu</button>
+          <a class="btn btn--primary" href="book.html" aria-current="page"><span data-i18n="common.nav.book">Book a film</span></a>
         </div>
       </div>
       <div class="mobile-drawer" id="mobile-drawer" hidden>
         <div class="container mobile-drawer__inner">
-          <a class="mobile-drawer__link" href="index.html">Home</a>
-          <a class="mobile-drawer__link" href="craft.html">3D Craft</a>
-          <a class="mobile-drawer__link" href="work.html">Selected Films &amp; Models</a>
-          <a class="mobile-drawer__link" href="process.html">48h Process</a>
-          <a class="mobile-drawer__link" href="pricing.html">Pricing &amp; Comparison</a>
-          <a class="mobile-drawer__link" href="faq.html">FAQ &amp; Studio</a>
-          <a class="mobile-drawer__link" href="book.html" aria-current="page">Book a Film / Free Preview</a>
+          <a class="mobile-drawer__link" href="index.html" data-i18n="common.drawer.home">Home</a>
+          <a class="mobile-drawer__link" href="craft.html" data-i18n="common.drawer.craft">3D Craft</a>
+          <a class="mobile-drawer__link" href="work.html" data-i18n="common.drawer.work">Selected Films &amp; Models</a>
+          <a class="mobile-drawer__link" href="process.html" data-i18n="common.drawer.process">48h Process</a>
+          <a class="mobile-drawer__link" href="pricing.html" data-i18n="common.drawer.pricing">Pricing &amp; Comparison</a>
+          <a class="mobile-drawer__link" href="faq.html" data-i18n="common.drawer.faq">FAQ &amp; Studio</a>
+          <a class="mobile-drawer__link" href="book.html" aria-current="page" data-i18n="common.drawer.book">Book a Film / Free Preview</a>
+          <div class="mobile-drawer__lang">
+            <span class="mobile-drawer__lang-label" data-i18n="common.drawer.langLabel">Language</span>
+            <div class="lang-switch" role="group" aria-label="Language">
+              <button type="button" class="lang-switch__btn" data-lang-btn="en" aria-pressed="true">EN</button>
+              <button type="button" class="lang-switch__btn" data-lang-btn="zh-Hant" aria-pressed="false">繁體中文</button>
+              <button type="button" class="lang-switch__btn" data-lang-btn="zh-Hans" aria-pressed="false">简体中文</button>
+            </div>
+          </div>
         </div>
       </div>
       <div class="scroll-bar" id="scroll-bar" aria-hidden="true"></div>
@@ -54,24 +67,24 @@
         <div class="container">
           <div class="close-grid">
             <div class="close-letter">
-              <div class="page-hero__kicker">Direct Booking · Zero Meetings</div>
-              <h1 class="close-letter__title">Start your 48-hour launch film</h1>
-              <p class="close-letter__body">
+              <div class="page-hero__kicker" data-i18n="book.hero.kicker">Direct Booking · Zero Meetings</div>
+              <h1 class="close-letter__title" data-i18n="book.hero.title">Start your 48-hour launch film</h1>
+              <p class="close-letter__body" data-i18n="book.hero.body">
                 Want to test our craft first? Select “Free 10-second custom teaser” — send your product URL and we cut a custom preview in your real UI and brand colours before you commit.
               </p>
 
               <dl class="about-facts" style="margin-top: var(--space-md);">
                 <div class="about-facts__row">
-                  <dt class="about-facts__label">Response Time</dt>
-                  <dd class="about-facts__val">Within 12 hours</dd>
+                  <dt class="about-facts__label" data-i18n="book.f1.k">Response Time</dt>
+                  <dd class="about-facts__val" data-i18n="book.f1.v">Within 12 hours</dd>
                 </div>
                 <div class="about-facts__row">
-                  <dt class="about-facts__label">Payment Protection</dt>
-                  <dd class="about-facts__val">50% start · 50% on approval</dd>
+                  <dt class="about-facts__label" data-i18n="book.f2.k">Payment Protection</dt>
+                  <dd class="about-facts__val" data-i18n="book.f2.v">50% start · 50% on approval</dd>
                 </div>
                 <div class="about-facts__row">
-                  <dt class="about-facts__label">Methods</dt>
-                  <dd class="about-facts__val">PayPal · Wise · Contra</dd>
+                  <dt class="about-facts__label" data-i18n="book.f3.k">Methods</dt>
+                  <dd class="about-facts__val" data-i18n="book.f3.v">PayPal · Wise · Contra</dd>
                 </div>
               </dl>
 
@@ -79,10 +92,10 @@
                 <div class="contact-row">
                   <a class="contact-link" href="mailto:tamlokyan0204@gmail.com?subject=Launch%20Film%20Inquiry">
                     <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="2" y="4" width="20" height="16" /><polyline points="22 6 12 13 2 6" /></svg>
-                    <span class="contact-link__label">Email</span>
+                    <span class="contact-link__label" data-i18n="book.contact.emailLabel">Email</span>
                     <span class="contact-link__value">tamlokyan0204@gmail.com</span>
                   </a>
-                  <button type="button" class="btn btn--quiet" data-copy-email>Copy email</button>
+                  <button type="button" class="btn btn--quiet" data-copy-email data-i18n="book.contact.copyBtn">Copy email</button>
                 </div>
               </div>
             </div>
@@ -91,41 +104,41 @@
               <input type="hidden" name="_subject" value="New FrameShip Studio Inquiry" />
               <input type="hidden" name="_captcha" value="false" />
               <div class="field">
-                <label for="f-email">Your email</label>
-                <input id="f-email" name="email" type="email" placeholder="founder@yourproduct.com" required />
+                <label for="f-email" data-i18n="book.form.emailLabel">Your email</label>
+                <input id="f-email" name="email" type="email" placeholder="founder@yourproduct.com" data-i18n-placeholder="book.form.emailPh" required />
               </div>
               <div class="field">
-                <label for="f-url">Product URL</label>
-                <input id="f-url" name="url" type="url" placeholder="https://yourproduct.com" required />
+                <label for="f-url" data-i18n="book.form.urlLabel">Product URL</label>
+                <input id="f-url" name="url" type="url" placeholder="https://yourproduct.com" data-i18n-placeholder="book.form.urlPh" required />
               </div>
               <div class="field">
-                <label for="f-plan">Package</label>
+                <label for="f-plan" data-i18n="book.form.planLabel">Package</label>
                 <select id="f-plan" name="plan">
-                  <option value="Free 10-second custom teaser">Free 10-second custom teaser</option>
-                  <option value="Launch Teaser ($199)">Launch Teaser ($199)</option>
-                  <option value="Full Launch Film ($299)" selected>Full Launch Film ($299)</option>
-                  <option value="Launch Bundle ($499)">Launch Bundle ($499)</option>
+                  <option value="Free 10-second custom teaser" data-i18n="book.form.plan0">Free 10-second custom teaser</option>
+                  <option value="Launch Teaser ($199)" data-i18n="book.form.plan1">Launch Teaser ($199)</option>
+                  <option value="Full Launch Film ($299)" selected data-i18n="book.form.plan2">Full Launch Film ($299)</option>
+                  <option value="Launch Bundle ($499)" data-i18n="book.form.plan3">Launch Bundle ($499)</option>
                 </select>
               </div>
               <div class="field">
-                <label for="f-model">Preferred film model</label>
+                <label for="f-model" data-i18n="book.form.modelLabel">Preferred film model</label>
                 <select id="f-model" name="model">
-                  <option value="Recommend the best fit for my product">Recommend the best fit for my product</option>
-                  <option value="Model 01 — 3D Hardware Cinema">Model 01 — 3D Hardware Cinema</option>
-                  <option value="Model 02 — Interactive UI Narrative">Model 02 — Interactive UI Narrative</option>
-                  <option value="Model 03 — Editorial Kinetic & Data">Model 03 — Editorial Kinetic &amp; Data</option>
-                  <option value="Model 04 — Mobile-First Social Story">Model 04 — Mobile-First Social Story</option>
+                  <option value="Recommend the best fit for my product" data-i18n="book.form.model0">Recommend the best fit for my product</option>
+                  <option value="Model 01 — 3D Hardware Cinema" data-i18n="book.form.model1">Model 01 — 3D Hardware Cinema</option>
+                  <option value="Model 02 — Interactive UI Narrative" data-i18n="book.form.model2">Model 02 — Interactive UI Narrative</option>
+                  <option value="Model 03 — Editorial Kinetic & Data" data-i18n="book.form.model3">Model 03 — Editorial Kinetic &amp; Data</option>
+                  <option value="Model 04 — Mobile-First Social Story" data-i18n="book.form.model4">Model 04 — Mobile-First Social Story</option>
                 </select>
               </div>
               <div class="field">
-                <label for="f-notes">Launch date and 2–3 key features</label>
-                <textarea id="f-notes" name="notes" placeholder="Launching on Product Hunt next Tuesday. Key moment: 1-click deployment and live latency graph."></textarea>
+                <label for="f-notes" data-i18n="book.form.notesLabel">Launch date and 2–3 key features</label>
+                <textarea id="f-notes" name="notes" placeholder="Launching on Product Hunt next Tuesday. Key moment: 1-click deployment and live latency graph." data-i18n-placeholder="book.form.notesPh"></textarea>
               </div>
               <button type="submit" class="btn btn--primary" id="submit-btn">
                 <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="22" y1="2" x2="11" y2="13" /><polygon points="22 2 15 22 11 13 2 9 22 2" /></svg>
-                <span id="submit-label">Send request directly</span>
+                <span id="submit-label" data-i18n="book.form.submit">Send request directly</span>
               </button>
-              <p class="form-status" id="delivery-hint" role="status" aria-live="polite">
+              <p class="form-status" id="delivery-hint" role="status" aria-live="polite" data-i18n="book.form.hint">
                 Submits straight to Andy's inbox — replies within 12 hours, zero meetings required.
               </p>
             </form>
@@ -137,11 +150,12 @@
     <footer class="site-footer" style="padding-block: var(--space-xl);">
       <div class="container">
         <div class="colophon" style="margin-top: 0; border-top: 0; padding-top: 0;">
-          <span class="colophon__brand"><span>FrameShip Studio · Run by Andy · Working async worldwide</span></span>
-          <span><a href="index.html">← Back to Home</a></span>
+          <span class="colophon__brand"><span data-i18n="common.footer.brand">FrameShip Studio · Run by Andy · Working async worldwide</span></span>
+          <span><a href="index.html" data-i18n="common.footer.backHome">← Back to Home</a></span>
         </div>
       </div>
     </footer>
+    <script src="i18n.js"></script>
     <script src="shared.js"></script>
   </body>
 </html>

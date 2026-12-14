@@ -11,7 +11,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Extra+Condensed:wght@200;400&family=Barlow:wght@300;400&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="styles.css" />
   </head>
-  <body>
+  <body data-page="process">
     <header class="site-nav">
       <div class="container site-nav__inner">
         <a class="brand-lockup" href="index.html" aria-label="FrameShip home">
@@ -24,26 +24,39 @@
           <span class="wordmark">FrameShip</span>
         </a>
         <nav class="nav-links" aria-label="Primary">
-          <a class="nav-link" href="craft.html">3D Craft</a>
-          <a class="nav-link" href="work.html">Selected Films</a>
-          <a class="nav-link" href="process.html" aria-current="page">48h Process</a>
-          <a class="nav-link" href="pricing.html">Pricing</a>
-          <a class="nav-link" href="faq.html">FAQ</a>
+          <a class="nav-link" href="craft.html" data-i18n="common.nav.craft">3D Craft</a>
+          <a class="nav-link" href="work.html" data-i18n="common.nav.work">Selected Films</a>
+          <a class="nav-link" href="process.html" aria-current="page" data-i18n="common.nav.process">48h Process</a>
+          <a class="nav-link" href="pricing.html" data-i18n="common.nav.pricing">Pricing</a>
+          <a class="nav-link" href="faq.html" data-i18n="common.nav.faq">FAQ</a>
         </nav>
         <div class="nav-right">
-          <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-expanded="false" aria-controls="mobile-drawer">Menu</button>
-          <a class="btn btn--primary" href="book.html"><span>Book a film</span></a>
+          <div class="lang-switch" role="group" aria-label="Language">
+            <button type="button" class="lang-switch__btn" data-lang-btn="en" title="English" aria-pressed="true">EN</button>
+            <button type="button" class="lang-switch__btn" data-lang-btn="zh-Hant" title="繁體中文" aria-pressed="false">繁</button>
+            <button type="button" class="lang-switch__btn" data-lang-btn="zh-Hans" title="简体中文" aria-pressed="false">简</button>
+          </div>
+          <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-expanded="false" aria-controls="mobile-drawer" data-i18n="common.nav.menu">Menu</button>
+          <a class="btn btn--primary" href="book.html"><span data-i18n="common.nav.book">Book a film</span></a>
         </div>
       </div>
       <div class="mobile-drawer" id="mobile-drawer" hidden>
         <div class="container mobile-drawer__inner">
-          <a class="mobile-drawer__link" href="index.html">Home</a>
-          <a class="mobile-drawer__link" href="craft.html">3D Craft</a>
-          <a class="mobile-drawer__link" href="work.html">Selected Films &amp; Models</a>
-          <a class="mobile-drawer__link" href="process.html" aria-current="page">48h Process</a>
-          <a class="mobile-drawer__link" href="pricing.html">Pricing &amp; Comparison</a>
-          <a class="mobile-drawer__link" href="faq.html">FAQ &amp; Studio</a>
-          <a class="mobile-drawer__link" href="book.html">Book a Film / Free Preview</a>
+          <a class="mobile-drawer__link" href="index.html" data-i18n="common.drawer.home">Home</a>
+          <a class="mobile-drawer__link" href="craft.html" data-i18n="common.drawer.craft">3D Craft</a>
+          <a class="mobile-drawer__link" href="work.html" data-i18n="common.drawer.work">Selected Films &amp; Models</a>
+          <a class="mobile-drawer__link" href="process.html" aria-current="page" data-i18n="common.drawer.process">48h Process</a>
+          <a class="mobile-drawer__link" href="pricing.html" data-i18n="common.drawer.pricing">Pricing &amp; Comparison</a>
+          <a class="mobile-drawer__link" href="faq.html" data-i18n="common.drawer.faq">FAQ &amp; Studio</a>
+          <a class="mobile-drawer__link" href="book.html" data-i18n="common.drawer.book">Book a Film / Free Preview</a>
+          <div class="mobile-drawer__lang">
+            <span class="mobile-drawer__lang-label" data-i18n="common.drawer.langLabel">Language</span>
+            <div class="lang-switch" role="group" aria-label="Language">
+              <button type="button" class="lang-switch__btn" data-lang-btn="en" aria-pressed="true">EN</button>
+              <button type="button" class="lang-switch__btn" data-lang-btn="zh-Hant" aria-pressed="false">繁體中文</button>
+              <button type="button" class="lang-switch__btn" data-lang-btn="zh-Hans" aria-pressed="false">简体中文</button>
+            </div>
+          </div>
         </div>
       </div>
       <div class="scroll-bar" id="scroll-bar" aria-hidden="true"></div>
@@ -52,9 +65,9 @@
     <main>
       <section class="page-hero">
         <div class="container">
-          <div class="page-hero__kicker">03 · Delivery Schedule</div>
-          <h1 class="page-hero__title">From URL to launch master in 48 hours</h1>
-          <p class="page-hero__lede">
+          <div class="page-hero__kicker" data-i18n="process.hero.kicker">03 · Delivery Schedule</div>
+          <h1 class="page-hero__title" data-i18n="process.hero.title">From URL to launch master in 48 hours</h1>
+          <p class="page-hero__lede" data-i18n="process.hero.lede">
             Designed for founders shipping on a deadline. No calendar links, no bloated kickoff decks, and no waiting three weeks for a rough storyboard.
           </p>
         </div>
@@ -63,35 +76,35 @@
       <section class="case-section">
         <div class="container">
           <div class="section-head">
-            <h2 class="section-head__title">Hour-by-hour timeline</h2>
-            <p class="section-head__note">Every project runs through five predictable checkpoints over email.</p>
+            <h2 class="section-head__title" data-i18n="process.timeline.title">Hour-by-hour timeline</h2>
+            <p class="section-head__note" data-i18n="process.timeline.note">Every project runs through five predictable checkpoints over email.</p>
           </div>
 
           <div class="timeline-list">
             <article class="timeline-row">
-              <div class="timeline-row__hour">Hour 00</div>
-              <h3 class="timeline-row__title">2-Minute Brief &amp; 50% Deposit</h3>
-              <p class="timeline-row__body">Send your live URL (or staging screenshots), pick your preferred film model, and note 2–3 product moments to spotlight. Once the 50% deposit clears via PayPal, Wise, or Contra, production starts immediately.</p>
+              <div class="timeline-row__hour" data-i18n="process.t1.hour">Hour 00</div>
+              <h3 class="timeline-row__title" data-i18n="process.t1.title">2-Minute Brief &amp; 50% Deposit</h3>
+              <p class="timeline-row__body" data-i18n="process.t1.body">Send your live URL (or staging screenshots), pick your preferred film model, and note 2–3 product moments to spotlight. Once the 50% deposit clears via PayPal, Wise, or Contra, production starts immediately.</p>
             </article>
             <article class="timeline-row">
-              <div class="timeline-row__hour">Hour 06</div>
-              <h3 class="timeline-row__title">Beat-by-Beat Script &amp; Soundtrack Lock</h3>
-              <p class="timeline-row__body">We reply with a tight 5–6 beat scene outline, exact on-screen copy (under 8 words per headline), and the matched soundtrack genre so you can approve the narrative angle before rendering.</p>
+              <div class="timeline-row__hour" data-i18n="process.t2.hour">Hour 06</div>
+              <h3 class="timeline-row__title" data-i18n="process.t2.title">Beat-by-Beat Script &amp; Soundtrack Lock</h3>
+              <p class="timeline-row__body" data-i18n="process.t2.body">We reply with a tight 5–6 beat scene outline, exact on-screen copy (under 8 words per headline), and the matched soundtrack genre so you can approve the narrative angle before rendering.</p>
             </article>
             <article class="timeline-row">
-              <div class="timeline-row__hour">Hour 24</div>
-              <h3 class="timeline-row__title">Full Watermarked 1080p First Cut</h3>
-              <p class="timeline-row__body">You receive a private link to the complete animated cut — real 3D hardware, macro UI interactions, kinetic typography, beat-locked music, and tactile SFX already mixed.</p>
+              <div class="timeline-row__hour" data-i18n="process.t3.hour">Hour 24</div>
+              <h3 class="timeline-row__title" data-i18n="process.t3.title">Full Watermarked 1080p First Cut</h3>
+              <p class="timeline-row__body" data-i18n="process.t3.body">You receive a private link to the complete animated cut — real 3D hardware, macro UI interactions, kinetic typography, beat-locked music, and tactile SFX already mixed.</p>
             </article>
             <article class="timeline-row">
-              <div class="timeline-row__hour">Hour 36</div>
-              <h3 class="timeline-row__title">Timestamped Revisions</h3>
-              <p class="timeline-row__body">Reply with concise timestamped notes (e.g. "0:06 swap metric to 12ms", "0:14 slow headline by 0.4s"). Because every scene is engineered in code, changes compile cleanly with zero re-keyframing drift.</p>
+              <div class="timeline-row__hour" data-i18n="process.t4.hour">Hour 36</div>
+              <h3 class="timeline-row__title" data-i18n="process.t4.title">Timestamped Revisions</h3>
+              <p class="timeline-row__body" data-i18n="process.t4.body">Reply with concise timestamped notes (e.g. "0:06 swap metric to 12ms", "0:14 slow headline by 0.4s"). Because every scene is engineered in code, changes compile cleanly with zero re-keyframing drift.</p>
             </article>
             <article class="timeline-row">
-              <div class="timeline-row__hour">Hour 48</div>
-              <h3 class="timeline-row__title">Balance &amp; Launch-Ready Masters</h3>
-              <p class="timeline-row__body">Approve the final cut, settle the remaining 50%, and download clean unwatermarked H.264 MP4 masters (16:9, 1:1, and 9:16 per your tier) optimized for Product Hunt, X, and LinkedIn.</p>
+              <div class="timeline-row__hour" data-i18n="process.t5.hour">Hour 48</div>
+              <h3 class="timeline-row__title" data-i18n="process.t5.title">Balance &amp; Launch-Ready Masters</h3>
+              <p class="timeline-row__body" data-i18n="process.t5.body">Approve the final cut, settle the remaining 50%, and download clean unwatermarked H.264 MP4 masters (16:9, 1:1, and 9:16 per your tier) optimized for Product Hunt, X, and LinkedIn.</p>
             </article>
           </div>
         </div>
@@ -100,15 +113,15 @@
       <section class="index-section reveal">
         <div class="container">
           <div class="section-head">
-            <h2 class="section-head__title">What you send vs. what we handle</h2>
-            <p class="section-head__note">Minimal founder lift — we extract brand tokens, capture high-DPI screens, and write the launch copy for you.</p>
+            <h2 class="section-head__title" data-i18n="process.split.title">What you send vs. what we handle</h2>
+            <p class="section-head__note" data-i18n="process.split.note">Minimal founder lift — we extract brand tokens, capture high-DPI screens, and write the launch copy for you.</p>
           </div>
 
           <div class="process-grid" style="grid-template-columns: repeat(2, minmax(0, 1fr));">
             <article class="process-step">
-              <div class="process-step__meta"><span>Your Side</span><span>~2 Minutes</span></div>
-              <h3 class="process-step__title">All we need from you</h3>
-              <p class="process-step__body">
+              <div class="process-step__meta"><span data-i18n="process.s1.m1">Your Side</span><span data-i18n="process.s1.m2">~2 Minutes</span></div>
+              <h3 class="process-step__title" data-i18n="process.s1.title">All we need from you</h3>
+              <p class="process-step__body" data-i18n-html="process.s1.body">
                 1. Your live landing page URL (or 2–4 clean screenshots / Figma frames).<br />
                 2. Your logo SVG (optional — we can extract it from your site).<br />
                 3. Two or three core pain points / features you want viewers to remember.<br />
@@ -116,9 +129,9 @@
               </p>
             </article>
             <article class="process-step">
-              <div class="process-step__meta"><span>FrameShip</span><span>Full Production</span></div>
-              <h3 class="process-step__title">Everything we handle</h3>
-              <p class="process-step__body">
+              <div class="process-step__meta"><span data-i18n="process.s2.m1">FrameShip</span><span data-i18n="process.s2.m2">Full Production</span></div>
+              <h3 class="process-step__title" data-i18n="process.s2.title">Everything we handle</h3>
+              <p class="process-step__body" data-i18n-html="process.s2.body">
                 1. Conversion-focused launch script &amp; visual hook.<br />
                 2. Custom WebGL 3D hardware lighting, camera moves &amp; UI recreation.<br />
                 3. Commercially cleared music selection + frame-accurate tactile SFX.<br />
@@ -133,12 +146,12 @@
       <section class="cta-band">
         <div class="container cta-band__inner">
           <div>
-            <h2 class="cta-band__title">Ready to lock your 48-hour slot?</h2>
-            <p class="cta-band__sub">Compare all three packages side by side or request a free 10-second preview first.</p>
+            <h2 class="cta-band__title" data-i18n="process.cta.title">Ready to lock your 48-hour slot?</h2>
+            <p class="cta-band__sub" data-i18n="process.cta.sub">Compare all three packages side by side or request a free 10-second preview first.</p>
           </div>
           <div class="cta-band__actions">
-            <a class="btn btn--primary" href="pricing.html">Compare Pricing →</a>
-            <a class="btn" href="book.html">Book Now</a>
+            <a class="btn btn--primary" href="pricing.html" data-i18n="process.cta.primary">Compare Pricing →</a>
+            <a class="btn" href="book.html" data-i18n="process.cta.secondary">Book Now</a>
           </div>
         </div>
       </section>
@@ -147,11 +160,12 @@
     <footer class="site-footer" style="padding-block: var(--space-xl);">
       <div class="container">
         <div class="colophon" style="margin-top: 0; border-top: 0; padding-top: 0;">
-          <span class="colophon__brand"><span>FrameShip Studio · Run by Andy · Working async worldwide</span></span>
+          <span class="colophon__brand"><span data-i18n="common.footer.brand">FrameShip Studio · Run by Andy · Working async worldwide</span></span>
           <span><a href="mailto:tamlokyan0204@gmail.com">tamlokyan0204@gmail.com</a></span>
         </div>
       </div>
     </footer>
+    <script src="i18n.js"></script>
     <script src="shared.js"></script>
   </body>
 </html>

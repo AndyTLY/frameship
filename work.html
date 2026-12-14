@@ -11,7 +11,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Extra+Condensed:wght@200;400&family=Barlow:wght@300;400&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="styles.css" />
   </head>
-  <body>
+  <body data-page="work">
     <header class="site-nav">
       <div class="container site-nav__inner">
         <a class="brand-lockup" href="index.html" aria-label="FrameShip home">
@@ -24,26 +24,39 @@
           <span class="wordmark">FrameShip</span>
         </a>
         <nav class="nav-links" aria-label="Primary">
-          <a class="nav-link" href="craft.html">3D Craft</a>
-          <a class="nav-link" href="work.html" aria-current="page">Selected Films</a>
-          <a class="nav-link" href="process.html">48h Process</a>
-          <a class="nav-link" href="pricing.html">Pricing</a>
-          <a class="nav-link" href="faq.html">FAQ</a>
+          <a class="nav-link" href="craft.html" data-i18n="common.nav.craft">3D Craft</a>
+          <a class="nav-link" href="work.html" aria-current="page" data-i18n="common.nav.work">Selected Films</a>
+          <a class="nav-link" href="process.html" data-i18n="common.nav.process">48h Process</a>
+          <a class="nav-link" href="pricing.html" data-i18n="common.nav.pricing">Pricing</a>
+          <a class="nav-link" href="faq.html" data-i18n="common.nav.faq">FAQ</a>
         </nav>
         <div class="nav-right">
-          <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-expanded="false" aria-controls="mobile-drawer">Menu</button>
-          <a class="btn btn--primary" href="book.html"><span>Book a film</span></a>
+          <div class="lang-switch" role="group" aria-label="Language">
+            <button type="button" class="lang-switch__btn" data-lang-btn="en" title="English" aria-pressed="true">EN</button>
+            <button type="button" class="lang-switch__btn" data-lang-btn="zh-Hant" title="繁體中文" aria-pressed="false">繁</button>
+            <button type="button" class="lang-switch__btn" data-lang-btn="zh-Hans" title="简体中文" aria-pressed="false">简</button>
+          </div>
+          <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-expanded="false" aria-controls="mobile-drawer" data-i18n="common.nav.menu">Menu</button>
+          <a class="btn btn--primary" href="book.html"><span data-i18n="common.nav.book">Book a film</span></a>
         </div>
       </div>
       <div class="mobile-drawer" id="mobile-drawer" hidden>
         <div class="container mobile-drawer__inner">
-          <a class="mobile-drawer__link" href="index.html">Home</a>
-          <a class="mobile-drawer__link" href="craft.html">3D Craft</a>
-          <a class="mobile-drawer__link" href="work.html" aria-current="page">Selected Films &amp; Models</a>
-          <a class="mobile-drawer__link" href="process.html">48h Process</a>
-          <a class="mobile-drawer__link" href="pricing.html">Pricing &amp; Comparison</a>
-          <a class="mobile-drawer__link" href="faq.html">FAQ &amp; Studio</a>
-          <a class="mobile-drawer__link" href="book.html">Book a Film / Free Preview</a>
+          <a class="mobile-drawer__link" href="index.html" data-i18n="common.drawer.home">Home</a>
+          <a class="mobile-drawer__link" href="craft.html" data-i18n="common.drawer.craft">3D Craft</a>
+          <a class="mobile-drawer__link" href="work.html" aria-current="page" data-i18n="common.drawer.work">Selected Films &amp; Models</a>
+          <a class="mobile-drawer__link" href="process.html" data-i18n="common.drawer.process">48h Process</a>
+          <a class="mobile-drawer__link" href="pricing.html" data-i18n="common.drawer.pricing">Pricing &amp; Comparison</a>
+          <a class="mobile-drawer__link" href="faq.html" data-i18n="common.drawer.faq">FAQ &amp; Studio</a>
+          <a class="mobile-drawer__link" href="book.html" data-i18n="common.drawer.book">Book a Film / Free Preview</a>
+          <div class="mobile-drawer__lang">
+            <span class="mobile-drawer__lang-label" data-i18n="common.drawer.langLabel">Language</span>
+            <div class="lang-switch" role="group" aria-label="Language">
+              <button type="button" class="lang-switch__btn" data-lang-btn="en" aria-pressed="true">EN</button>
+              <button type="button" class="lang-switch__btn" data-lang-btn="zh-Hant" aria-pressed="false">繁體中文</button>
+              <button type="button" class="lang-switch__btn" data-lang-btn="zh-Hans" aria-pressed="false">简体中文</button>
+            </div>
+          </div>
         </div>
       </div>
       <div class="scroll-bar" id="scroll-bar" aria-hidden="true"></div>
@@ -52,9 +65,9 @@
     <main>
       <section class="page-hero">
         <div class="container">
-          <div class="page-hero__kicker">02 · Studio Film Models</div>
-          <h1 class="page-hero__title">Four bespoke film models, not one recycled template</h1>
-          <p class="page-hero__lede">
+          <div class="page-hero__kicker" data-i18n="work.hero.kicker">02 · Studio Film Models</div>
+          <h1 class="page-hero__title" data-i18n="work.hero.title">Four bespoke film models, not one recycled template</h1>
+          <p class="page-hero__lede" data-i18n="work.hero.lede">
             Each studio concept below demonstrates a completely separate direction — unique visual grammar, custom camera choreography, and its own commercially cleared soundtrack genre.
           </p>
         </div>
@@ -70,20 +83,20 @@
               </div>
               <div class="model-card__body">
                 <div class="model-card__top">
-                  <span class="model-card__id">Model 01 · 3D Hardware Cinema</span>
-                  <span class="model-card__runtime">20 seconds · Studio Concept</span>
+                  <span class="model-card__id" data-i18n="work.m1.id">Model 01 · 3D Hardware Cinema</span>
+                  <span class="model-card__runtime" data-i18n="work.m1.runtime">20 seconds · Studio Concept</span>
                 </div>
-                <h2 class="model-card__title">FrameShip v4 Flagship Reel</h2>
-                <p class="model-card__desc">
+                <h2 class="model-card__title" data-i18n="work.m1.title">FrameShip v4 Flagship Reel</h2>
+                <p class="model-card__desc" data-i18n="work.m1.desc">
                   High-voltage commercial structure: Before/After static-page smash → sunlit 3D MacBook Pro zoom-dive → 2.2× macro command bar → liquid-silk 3D Titanium iPhone → 0.76s acceleration montage.
                 </p>
                 <div class="model-card__specs">
-                  <div><span class="model-card__spec-k">Best For</span><span class="model-card__spec-v">Product Hunt #1 push &amp; hero reels</span></div>
-                  <div><span class="model-card__spec-k">Soundtrack</span><span class="model-card__spec-v">138 BPM Electronic Anthem + Foley</span></div>
-                  <div><span class="model-card__spec-k">Color World</span><span class="model-card__spec-v">Obsidian ↔ Daylight ↔ Liquid Silk</span></div>
-                  <div><span class="model-card__spec-k">Recommended Tier</span><span class="model-card__spec-v">Full Launch Film ($299)</span></div>
+                  <div><span class="model-card__spec-k" data-i18n="work.spec.bestFor">Best For</span><span class="model-card__spec-v" data-i18n="work.m1.bestFor">Product Hunt #1 push &amp; hero reels</span></div>
+                  <div><span class="model-card__spec-k" data-i18n="work.spec.soundtrack">Soundtrack</span><span class="model-card__spec-v" data-i18n="work.m1.soundtrack">138 BPM Electronic Anthem + Foley</span></div>
+                  <div><span class="model-card__spec-k" data-i18n="work.spec.colorWorld">Color World</span><span class="model-card__spec-v" data-i18n="work.m1.colorWorld">Obsidian ↔ Daylight ↔ Liquid Silk</span></div>
+                  <div><span class="model-card__spec-k" data-i18n="work.spec.tier">Recommended Tier</span><span class="model-card__spec-v" data-i18n="work.m1.tier">Full Launch Film ($299)</span></div>
                 </div>
-                <a class="btn btn--primary" href="book.html?plan=Full+Launch+Film">Book Model 01 →</a>
+                <a class="btn btn--primary" href="book.html?plan=Full+Launch+Film" data-i18n="work.m1.cta">Book Model 01 →</a>
               </div>
             </article>
 
@@ -94,20 +107,20 @@
               </div>
               <div class="model-card__body">
                 <div class="model-card__top">
-                  <span class="model-card__id">Model 02 · Interactive UI Narrative</span>
-                  <span class="model-card__runtime">28 seconds · Studio Concept</span>
+                  <span class="model-card__id" data-i18n="work.m2.id">Model 02 · Interactive UI Narrative</span>
+                  <span class="model-card__runtime" data-i18n="work.m2.runtime">28 seconds · Studio Concept</span>
                 </div>
-                <h2 class="model-card__title">Kinetix — DevOps Incident Story</h2>
-                <p class="model-card__desc">
+                <h2 class="model-card__title" data-i18n="work.m2.title">Kinetix — DevOps Incident Story</h2>
+                <p class="model-card__desc" data-i18n="work.m2.desc">
                   Problem-to-resolution developer storytelling: production outage alerts → execution trace waterfall → animated code diff patch &amp; canary check → live recovery telemetry. Zero 3D laptop template.
                 </p>
                 <div class="model-card__specs">
-                  <div><span class="model-card__spec-k">Best For</span><span class="model-card__spec-v">DevTools, AI coding, analytics SaaS</span></div>
-                  <div><span class="model-card__spec-k">Soundtrack</span><span class="model-card__spec-v">Dark Thriller → Analog Synthwave</span></div>
-                  <div><span class="model-card__spec-k">Color World</span><span class="model-card__spec-v">Dark IDE Indigo &amp; Alert Crimson</span></div>
-                  <div><span class="model-card__spec-k">Recommended Tier</span><span class="model-card__spec-v">Full Launch Film ($299)</span></div>
+                  <div><span class="model-card__spec-k" data-i18n="work.spec.bestFor">Best For</span><span class="model-card__spec-v" data-i18n="work.m2.bestFor">DevTools, AI coding, analytics SaaS</span></div>
+                  <div><span class="model-card__spec-k" data-i18n="work.spec.soundtrack">Soundtrack</span><span class="model-card__spec-v" data-i18n="work.m2.soundtrack">Dark Thriller → Analog Synthwave</span></div>
+                  <div><span class="model-card__spec-k" data-i18n="work.spec.colorWorld">Color World</span><span class="model-card__spec-v" data-i18n="work.m2.colorWorld">Dark IDE Indigo &amp; Alert Crimson</span></div>
+                  <div><span class="model-card__spec-k" data-i18n="work.spec.tier">Recommended Tier</span><span class="model-card__spec-v" data-i18n="work.m2.tier">Full Launch Film ($299)</span></div>
                 </div>
-                <a class="btn" href="book.html?plan=Full+Launch+Film">Book Model 02 →</a>
+                <a class="btn" href="book.html?plan=Full+Launch+Film" data-i18n="work.m2.cta">Book Model 02 →</a>
               </div>
             </article>
 
@@ -118,20 +131,20 @@
               </div>
               <div class="model-card__body">
                 <div class="model-card__top">
-                  <span class="model-card__id">Model 03 · Editorial Kinetic &amp; Data</span>
-                  <span class="model-card__runtime">18 seconds · Studio Concept</span>
+                  <span class="model-card__id" data-i18n="work.m3.id">Model 03 · Editorial Kinetic &amp; Data</span>
+                  <span class="model-card__runtime" data-i18n="work.m3.runtime">18 seconds · Studio Concept</span>
                 </div>
-                <h2 class="model-card__title">VaultMesh — Zero-Trust Security</h2>
-                <p class="model-card__desc">
+                <h2 class="model-card__title" data-i18n="work.m3.title">VaultMesh — Zero-Trust Security</h2>
+                <p class="model-card__desc" data-i18n="work.m3.desc">
                   Swiss architectural typography &amp; live system diagrams built specifically for text-heavy or backend products: strikethrough claim → animated edge topology → live latency curve → 3-line SDK proof.
                 </p>
                 <div class="model-card__specs">
-                  <div><span class="model-card__spec-k">Best For</span><span class="model-card__spec-v">Security, APIs, infra, fintech B2B</span></div>
-                  <div><span class="model-card__spec-k">Soundtrack</span><span class="model-card__spec-v">Dry 808 Minimal Percussion</span></div>
-                  <div><span class="model-card__spec-k">Color World</span><span class="model-card__spec-v">Swiss Porcelain, Ink &amp; Vermilion</span></div>
-                  <div><span class="model-card__spec-k">Recommended Tier</span><span class="model-card__spec-v">Launch Teaser ($199) or $299</span></div>
+                  <div><span class="model-card__spec-k" data-i18n="work.spec.bestFor">Best For</span><span class="model-card__spec-v" data-i18n="work.m3.bestFor">Security, APIs, infra, fintech B2B</span></div>
+                  <div><span class="model-card__spec-k" data-i18n="work.spec.soundtrack">Soundtrack</span><span class="model-card__spec-v" data-i18n="work.m3.soundtrack">Dry 808 Minimal Percussion</span></div>
+                  <div><span class="model-card__spec-k" data-i18n="work.spec.colorWorld">Color World</span><span class="model-card__spec-v" data-i18n="work.m3.colorWorld">Swiss Porcelain, Ink &amp; Vermilion</span></div>
+                  <div><span class="model-card__spec-k" data-i18n="work.spec.tier">Recommended Tier</span><span class="model-card__spec-v" data-i18n="work.m3.tier">Launch Teaser ($199) or $299</span></div>
                 </div>
-                <a class="btn" href="book.html?plan=Launch+Teaser">Book Model 03 →</a>
+                <a class="btn" href="book.html?plan=Launch+Teaser" data-i18n="work.m3.cta">Book Model 03 →</a>
               </div>
             </article>
 
@@ -142,20 +155,20 @@
               </div>
               <div class="model-card__body">
                 <div class="model-card__top">
-                  <span class="model-card__id">Model 04 · Mobile-First Social Story</span>
-                  <span class="model-card__runtime">16 seconds · Studio Concept</span>
+                  <span class="model-card__id" data-i18n="work.m4.id">Model 04 · Mobile-First Social Story</span>
+                  <span class="model-card__runtime" data-i18n="work.m4.runtime">16 seconds · Studio Concept</span>
                 </div>
-                <h2 class="model-card__title">LumaEvent — Consumer QR Photo App</h2>
-                <p class="model-card__desc">
+                <h2 class="model-card__title" data-i18n="work.m4.title">LumaEvent — Consumer QR Photo App</h2>
+                <p class="model-card__desc" data-i18n="work.m4.desc">
                   Warm sunlit lifestyle presentation built for mobile apps and consumer tools: clean kinetic hook → sunlit 3D Titanium iPhone with live scrolling photo gallery &amp; notification drop → multi-format social cards.
                 </p>
                 <div class="model-card__specs">
-                  <div><span class="model-card__spec-k">Best For</span><span class="model-card__spec-v">Mobile apps, consumer AI, event SaaS</span></div>
-                  <div><span class="model-card__spec-k">Soundtrack</span><span class="model-card__spec-v">Warm Minimal Rhodes House Groove</span></div>
-                  <div><span class="model-card__spec-k">Color World</span><span class="model-card__spec-v">Sunlit Cream &amp; Terracotta Coral</span></div>
-                  <div><span class="model-card__spec-k">Recommended Tier</span><span class="model-card__spec-v">Launch Bundle ($499) for 9:16 cuts</span></div>
+                  <div><span class="model-card__spec-k" data-i18n="work.spec.bestFor">Best For</span><span class="model-card__spec-v" data-i18n="work.m4.bestFor">Mobile apps, consumer AI, event SaaS</span></div>
+                  <div><span class="model-card__spec-k" data-i18n="work.spec.soundtrack">Soundtrack</span><span class="model-card__spec-v" data-i18n="work.m4.soundtrack">Warm Minimal Rhodes House Groove</span></div>
+                  <div><span class="model-card__spec-k" data-i18n="work.spec.colorWorld">Color World</span><span class="model-card__spec-v" data-i18n="work.m4.colorWorld">Sunlit Cream &amp; Terracotta Coral</span></div>
+                  <div><span class="model-card__spec-k" data-i18n="work.spec.tier">Recommended Tier</span><span class="model-card__spec-v" data-i18n="work.m4.tier">Launch Bundle ($499) for 9:16 cuts</span></div>
                 </div>
-                <a class="btn" href="book.html?plan=Launch+Bundle">Book Model 04 →</a>
+                <a class="btn" href="book.html?plan=Launch+Bundle" data-i18n="work.m4.cta">Book Model 04 →</a>
               </div>
             </article>
           </div>
@@ -166,63 +179,63 @@
       <section class="index-section reveal" aria-labelledby="model-compare-heading">
         <div class="container">
           <div class="section-head">
-            <h2 id="model-compare-heading" class="section-head__title">Side-by-side model comparison</h2>
-            <p class="section-head__note">Not sure which style fits your launch? Compare all four models across visual focus, music, pacing, and ideal product type.</p>
+            <h2 id="model-compare-heading" class="section-head__title" data-i18n="work.compare.title">Side-by-side model comparison</h2>
+            <p class="section-head__note" data-i18n="work.compare.note">Not sure which style fits your launch? Compare all four models across visual focus, music, pacing, and ideal product type.</p>
           </div>
 
           <div class="table-scroll">
             <table class="compare-table">
               <thead>
                 <tr>
-                  <th>Comparison Axis</th>
-                  <th class="is-featured">Model 01<br />3D Hardware Cinema</th>
-                  <th>Model 02<br />Interactive UI Narrative</th>
-                  <th>Model 03<br />Editorial Kinetic &amp; Data</th>
-                  <th>Model 04<br />Mobile-First Social</th>
+                  <th data-i18n="work.tbl.h0">Comparison Axis</th>
+                  <th class="is-featured" data-i18n-html="work.tbl.h1">Model 01<br />3D Hardware Cinema</th>
+                  <th data-i18n-html="work.tbl.h2">Model 02<br />Interactive UI Narrative</th>
+                  <th data-i18n-html="work.tbl.h3">Model 03<br />Editorial Kinetic &amp; Data</th>
+                  <th data-i18n-html="work.tbl.h4">Model 04<br />Mobile-First Social</th>
                 </tr>
               </thead>
               <tbody>
                 <tr>
-                  <th>Primary Visual Hero</th>
-                  <td class="is-featured">3D MacBook &amp; iPhone + Macro UI</td>
-                  <td>Real product screens, code diffs &amp; charts</td>
-                  <td>Swiss typography, live topology &amp; curves</td>
-                  <td>3D Titanium iPhone &amp; warm lifestyle cards</td>
+                  <th data-i18n="work.tbl.r1.k">Primary Visual Hero</th>
+                  <td class="is-featured" data-i18n="work.tbl.r1.v1">3D MacBook &amp; iPhone + Macro UI</td>
+                  <td data-i18n="work.tbl.r1.v2">Real product screens, code diffs &amp; charts</td>
+                  <td data-i18n="work.tbl.r1.v3">Swiss typography, live topology &amp; curves</td>
+                  <td data-i18n="work.tbl.r1.v4">3D Titanium iPhone &amp; warm lifestyle cards</td>
                 </tr>
                 <tr>
-                  <th>Ideal Product Type</th>
-                  <td class="is-featured">Flagship SaaS &amp; AI tools launching big</td>
-                  <td>DevTools, dashboards, workflow platforms</td>
-                  <td>APIs, security, infra, text-heavy B2B</td>
-                  <td>iOS/Android apps, consumer &amp; creator SaaS</td>
+                  <th data-i18n="work.tbl.r2.k">Ideal Product Type</th>
+                  <td class="is-featured" data-i18n="work.tbl.r2.v1">Flagship SaaS &amp; AI tools launching big</td>
+                  <td data-i18n="work.tbl.r2.v2">DevTools, dashboards, workflow platforms</td>
+                  <td data-i18n="work.tbl.r2.v3">APIs, security, infra, text-heavy B2B</td>
+                  <td data-i18n="work.tbl.r2.v4">iOS/Android apps, consumer &amp; creator SaaS</td>
                 </tr>
                 <tr>
-                  <th>Pacing &amp; Cut Rhythm</th>
-                  <td class="is-featured">Fast 2.0s → 0.76s acceleration climax</td>
-                  <td>Story-led 3.0s UI walkthrough arcs</td>
-                  <td>Sharp 1.8s Swiss snaps &amp; 0.8s data hits</td>
-                  <td>Breezy, thumb-stopping social cadence</td>
+                  <th data-i18n="work.tbl.r3.k">Pacing &amp; Cut Rhythm</th>
+                  <td class="is-featured" data-i18n="work.tbl.r3.v1">Fast 2.0s → 0.76s acceleration climax</td>
+                  <td data-i18n="work.tbl.r3.v2">Story-led 3.0s UI walkthrough arcs</td>
+                  <td data-i18n="work.tbl.r3.v3">Sharp 1.8s Swiss snaps &amp; 0.8s data hits</td>
+                  <td data-i18n="work.tbl.r3.v4">Breezy, thumb-stopping social cadence</td>
                 </tr>
                 <tr>
-                  <th>Soundtrack Mood</th>
-                  <td class="is-featured">High-energy 138 BPM electronic</td>
-                  <td>Dark tension into analog synthwave</td>
-                  <td>Dry minimalist 808 percussion</td>
-                  <td>Warm minimal Rhodes house groove</td>
+                  <th data-i18n="work.tbl.r4.k">Soundtrack Mood</th>
+                  <td class="is-featured" data-i18n="work.tbl.r4.v1">High-energy 138 BPM electronic</td>
+                  <td data-i18n="work.tbl.r4.v2">Dark tension into analog synthwave</td>
+                  <td data-i18n="work.tbl.r4.v3">Dry minimalist 808 percussion</td>
+                  <td data-i18n="work.tbl.r4.v4">Warm minimal Rhodes house groove</td>
                 </tr>
                 <tr>
-                  <th>Works Without Flashy UI?</th>
-                  <td class="is-featured">Needs 1–2 clean hero screens</td>
-                  <td>Needs real app dashboard / terminal</td>
-                  <td><span class="compare-check">Yes — excels on abstract/API products</span></td>
-                  <td>Needs 2–3 mobile screens or flows</td>
+                  <th data-i18n="work.tbl.r5.k">Works Without Flashy UI?</th>
+                  <td class="is-featured" data-i18n="work.tbl.r5.v1">Needs 1–2 clean hero screens</td>
+                  <td data-i18n="work.tbl.r5.v2">Needs real app dashboard / terminal</td>
+                  <td><span class="compare-check" data-i18n="work.tbl.r5.v3">Yes — excels on abstract/API products</span></td>
+                  <td data-i18n="work.tbl.r5.v4">Needs 2–3 mobile screens or flows</td>
                 </tr>
                 <tr>
-                  <th>Best Matching Package</th>
-                  <td class="is-featured">Full Launch Film ($299)</td>
-                  <td>Full Launch Film ($299)</td>
-                  <td>Launch Teaser ($199) or $299</td>
-                  <td>Launch Bundle ($499 · 9:16 cuts)</td>
+                  <th data-i18n="work.tbl.r6.k">Best Matching Package</th>
+                  <td class="is-featured" data-i18n="work.tbl.r6.v1">Full Launch Film ($299)</td>
+                  <td data-i18n="work.tbl.r6.v2">Full Launch Film ($299)</td>
+                  <td data-i18n="work.tbl.r6.v3">Launch Teaser ($199) or $299</td>
+                  <td data-i18n="work.tbl.r6.v4">Launch Bundle ($499 · 9:16 cuts)</td>
                 </tr>
               </tbody>
             </table>
@@ -233,12 +246,12 @@
       <section class="cta-band">
         <div class="container cta-band__inner">
           <div>
-            <h2 class="cta-band__title">Want us to pick the best model for your product?</h2>
-            <p class="cta-band__sub">Send your URL and we'll recommend the strongest visual direction — or cut a free 10s teaser first.</p>
+            <h2 class="cta-band__title" data-i18n="work.cta.title">Want us to pick the best model for your product?</h2>
+            <p class="cta-band__sub" data-i18n="work.cta.sub">Send your URL and we'll recommend the strongest visual direction — or cut a free 10s teaser first.</p>
           </div>
           <div class="cta-band__actions">
-            <a class="btn btn--primary" href="book.html">Request Free Preview →</a>
-            <a class="btn" href="pricing.html">Compare Packages</a>
+            <a class="btn btn--primary" href="book.html" data-i18n="work.cta.primary">Request Free Preview →</a>
+            <a class="btn" href="pricing.html" data-i18n="work.cta.secondary">Compare Packages</a>
           </div>
         </div>
       </section>
@@ -247,11 +260,12 @@
     <footer class="site-footer" style="padding-block: var(--space-xl);">
       <div class="container">
         <div class="colophon" style="margin-top: 0; border-top: 0; padding-top: 0;">
-          <span class="colophon__brand"><span>FrameShip Studio · Run by Andy · Working async worldwide</span></span>
+          <span class="colophon__brand"><span data-i18n="common.footer.brand">FrameShip Studio · Run by Andy · Working async worldwide</span></span>
           <span><a href="mailto:tamlokyan0204@gmail.com">tamlokyan0204@gmail.com</a></span>
         </div>
       </div>
     </footer>
+    <script src="i18n.js"></script>
     <script src="shared.js"></script>
   </body>
 </html>

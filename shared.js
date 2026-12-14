@@ -46,13 +46,23 @@ if ("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-mot
   });
 }
 
+// Helper for localized UI copy
+function tr(key, fallback) {
+  if (window.FrameShipI18n && typeof window.FrameShipI18n.t === "function") {
+    const v = window.FrameShipI18n.t(key);
+    if (v && v !== key) return v;
+  }
+  return fallback;
+}
+
 // 1-click Copy Email button
 document.querySelectorAll("[data-copy-email]").forEach((btn) => {
   btn.addEventListener("click", () => {
     navigator.clipboard?.writeText("tamlokyan0204@gmail.com").then(() => {
-      const orig = btn.textContent;
-      btn.textContent = "Copied!";
-      setTimeout(() => { btn.textContent = orig; }, 2000);
+      btn.textContent = tr("common.js.copied", "Copied!");
+      setTimeout(() => {
+        btn.textContent = tr("book.contact.copyBtn", "Copy email");
+      }, 2000);
     }).catch(() => {});
   });
 });
@@ -86,10 +96,10 @@ if (form) {
     const notes = document.getElementById("f-notes")?.value.trim() || "";
 
     if (submitBtn) submitBtn.disabled = true;
-    if (submitLabel) submitLabel.textContent = "Sending...";
+    if (submitLabel) submitLabel.textContent = tr("common.js.sending", "Sending...");
     if (statusEl) {
       statusEl.className = "form-status";
-      statusEl.textContent = "Sending your brief directly to FrameShip...";
+      statusEl.textContent = tr("common.js.sendingHint", "Sending your brief directly to FrameShip...");
     }
 
     try {
@@ -102,28 +112,29 @@ if (form) {
           product_url: url,
           package: plan,
           film_model: model,
+          language: window.FrameShipI18n?.getLang?.() || "en",
           notes: notes || "(none)",
         }),
       });
       if (!res.ok) throw new Error("FormSubmit HTTP " + res.status);
       if (statusEl) {
         statusEl.className = "form-status form-status--ok";
-        statusEl.textContent = "Received! Expect a reply (or your 10s preview) within 12 hours.";
+        statusEl.textContent = tr("common.js.sentOk", "Received! Expect a reply (or your 10s preview) within 12 hours.");
       }
-      if (submitLabel) submitLabel.textContent = "Request sent";
+      if (submitLabel) submitLabel.textContent = tr("common.js.sentBtn", "Request sent");
       form.reset();
     } catch (err) {
       const subject = encodeURIComponent(`FrameShip Inquiry: ${plan}`);
       const body = encodeURIComponent(`From: ${email}\nProduct URL: ${url}\nPackage: ${plan}\nPreferred Model: ${model}\n\nNotes:\n${notes}`);
       if (statusEl) {
         statusEl.className = "form-status form-status--err";
-        statusEl.textContent = "Direct submit unavailable — opening pre-filled email to tamlokyan0204@gmail.com.";
+        statusEl.textContent = tr("common.js.sentFallback", "Direct submit unavailable — opening pre-filled email to tamlokyan0204@gmail.com.");
       }
       window.location.href = `mailto:tamlokyan0204@gmail.com?subject=${subject}&body=${body}`;
     } finally {
       setTimeout(() => {
         if (submitBtn) submitBtn.disabled = false;
-        if (submitLabel) submitLabel.textContent = "Send request directly";
+        if (submitLabel) submitLabel.textContent = tr("common.js.sendBtn", "Send request directly");
       }, 2500);
     }
   });
