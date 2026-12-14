@@ -127,7 +127,7 @@
                   <rect x="2" y="4" width="20" height="16" rx="1" />
                   <polygon points="10 9 16 12 10 15 10 9" />
                 </svg>
-                <span data-i18n="index.hero.caption">FrameShip v4 flagship reel, 20 seconds</span>
+                <span data-i18n="index.hero.caption">FrameShip v5 flagship reel, 24 seconds</span>
               </span>
               <div class="reel-controls">
                 <button type="button" class="btn btn--quiet" id="hero-toggle-play">
@@ -144,17 +144,17 @@
 
       <div class="chapter-band" role="group" aria-label="Jump to showreel scene">
         <div class="container chapter-grid">
-          <button type="button" class="chapter-btn" data-seek="0.95" aria-pressed="true">
-            <span data-i18n="index.chapter.0">Before → Offer Hook</span>
+          <button type="button" class="chapter-btn" data-seek="1.95" aria-pressed="true">
+            <span data-i18n="index.chapter.0">Static Page → Claim</span>
           </button>
-          <button type="button" class="chapter-btn" data-seek="3.2" aria-pressed="false">
+          <button type="button" class="chapter-btn" data-seek="4.0" aria-pressed="false">
             <span data-i18n="index.chapter.1">3D MacBook Dive</span>
           </button>
-          <button type="button" class="chapter-btn" data-seek="6.2" aria-pressed="false">
-            <span data-i18n="index.chapter.2">Macro UI &amp; Formats</span>
+          <button type="button" class="chapter-btn" data-seek="8.8" aria-pressed="false">
+            <span data-i18n="index.chapter.2">Macro UI Proof</span>
           </button>
-          <button type="button" class="chapter-btn" data-seek="11.2" aria-pressed="false">
-            <span data-i18n="index.chapter.3">iPhone &amp; Offer Cuts</span>
+          <button type="button" class="chapter-btn" data-seek="15.4" aria-pressed="false">
+            <span data-i18n="index.chapter.3">4 Worlds &amp; Formats</span>
           </button>
         </div>
       </div>
@@ -177,10 +177,10 @@
               <div class="model-card__body">
                 <div class="model-card__top">
                   <span class="model-card__id" data-i18n="index.m1.id">Model 01 · 3D Hardware Cinema</span>
-                  <span class="model-card__runtime" data-i18n="index.m1.runtime">20s · Electronic Anthem</span>
+                  <span class="model-card__runtime" data-i18n="index.m1.runtime">24s · Minimal Cinematic Tech</span>
                 </div>
-                <h3 class="model-card__title" data-i18n="index.m1.title">FrameShip v4 Showreel</h3>
-                <p class="model-card__desc" data-i18n="index.m1.desc">Sunlit 3D MacBook dive, liquid-silk Titanium iPhone, and 0.76s acceleration cuts for flagship launches.</p>
+                <h3 class="model-card__title" data-i18n="index.m1.title">FrameShip v5 Flagship Reel</h3>
+                <p class="model-card__desc" data-i18n="index.m1.desc">Architectural 3D MacBook dive into live UI, pixel-sharp code diff proof, 4-world range montage, and multi-aspect masters.</p>
               </div>
             </article>
 
@@ -315,7 +315,7 @@
 
     <dialog class="theater-dialog" id="theater-dialog" aria-labelledby="theater-title">
       <div class="theater-dialog__bar">
-        <h3 id="theater-title" class="theater-dialog__title" data-i18n="index.theater.title">FrameShip v4 Flagship Showreel</h3>
+        <h3 id="theater-title" class="theater-dialog__title" data-i18n="index.theater.title">FrameShip v5 Flagship Showreel</h3>
         <button type="button" class="btn btn--quiet" id="close-theater-btn" data-i18n="index.theater.close">Close</button>
       </div>
       <video id="theater-video" src="assets/cinema3d-reel.mp4" poster="assets/cinema3d-poster.jpg" controls playsinline></video>
@@ -394,7 +394,7 @@
       if (heroVideo) {
         heroVideo.addEventListener("timeupdate", () => {
           const t = heroVideo.currentTime;
-          const idx = t < 2.61 ? 0 : t < 5.65 ? 1 : t < 10.43 ? 2 : 3;
+          const idx = t < 2.6 ? 0 : t < 7.4 ? 1 : t < 12.8 ? 2 : 3;
           chapterBtns.forEach((b, i) => b.setAttribute("aria-pressed", String(i === idx)));
         });
       }
