@@ -670,11 +670,57 @@ h3 {
   color: var(--color-ink);
 }
 
-/* 48-Hour Process Grid */
+/* 48-Hour Process, About & FAQ Sections */
 .process-section,
+.about-section,
 .faq-section {
   padding-block: var(--section-gap-s) var(--section-gap);
   border-top: var(--rule-hair) solid var(--color-rule);
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+  gap: var(--gap-columns);
+  align-items: start;
+}
+
+.about-copy {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+  color: var(--color-ink-2);
+  font-size: var(--text-lead);
+  font-weight: 300;
+  line-height: 1.6;
+  max-width: 54ch;
+}
+
+.about-facts {
+  border-top: var(--rule-hair) solid var(--color-rule);
+}
+
+.about-facts__row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-md);
+  padding-block: var(--space-md);
+  border-bottom: var(--rule-hair) solid var(--color-rule);
+}
+
+.about-facts__label {
+  font-size: var(--text-sm);
+  color: var(--color-muted);
+}
+
+.about-facts__val {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: var(--text-xl);
+  text-transform: uppercase;
+  color: var(--color-ink);
+  text-align: right;
 }
 
 .process-grid {
@@ -998,6 +1044,7 @@ h3 {
   .hero__grid,
   .section-head,
   .preview-stage,
+  .about-grid,
   .close-grid {
     grid-template-columns: minmax(0, 1fr);
   }
