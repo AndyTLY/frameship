@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>3D Craft &amp; Pipeline — FrameShip Studio</title>
+    <meta name="description" content="How FrameShip engineers 3D WebGL hardware, razor-sharp UI micro-interactions, and tactile foley in 48 hours." />
+    <link rel="icon" type="image/svg+xml" href="assets/logo.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Extra+Condensed:wght@200;400&family=Barlow:wght@300;400&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-nav">
+      <div class="container site-nav__inner">
+        <a class="brand-lockup" href="index.html" aria-label="FrameShip home">
+          <svg class="brand-mark" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+            <g class="brand-mark__frame" stroke="currentColor" stroke-width="4" stroke-linecap="square">
+              <path d="M10 22V10H22" /><path d="M42 10H54V22" /><path d="M54 42V54H42" /><path d="M22 54H10V42" />
+            </g>
+            <path class="brand-mark__play" d="M25 20L45 32L25 44V20Z" fill="var(--color-accent)" />
+          </svg>
+          <span class="wordmark">FrameShip</span>
+        </a>
+        <nav class="nav-links" aria-label="Primary">
+          <a class="nav-link" href="craft.html" aria-current="page">3D Craft</a>
+          <a class="nav-link" href="work.html">Selected Films</a>
+          <a class="nav-link" href="process.html">48h Process</a>
+          <a class="nav-link" href="pricing.html">Pricing</a>
+          <a class="nav-link" href="faq.html">FAQ</a>
+        </nav>
+        <div class="nav-right">
+          <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-expanded="false" aria-controls="mobile-drawer">Menu</button>
+          <a class="btn btn--primary" href="book.html"><span>Book a film</span></a>
+        </div>
+      </div>
+      <div class="mobile-drawer" id="mobile-drawer" hidden>
+        <div class="container mobile-drawer__inner">
+          <a class="mobile-drawer__link" href="index.html">Home</a>
+          <a class="mobile-drawer__link" href="craft.html" aria-current="page">3D Craft</a>
+          <a class="mobile-drawer__link" href="work.html">Selected Films &amp; Models</a>
+          <a class="mobile-drawer__link" href="process.html">48h Process</a>
+          <a class="mobile-drawer__link" href="pricing.html">Pricing &amp; Comparison</a>
+          <a class="mobile-drawer__link" href="faq.html">FAQ &amp; Studio</a>
+          <a class="mobile-drawer__link" href="book.html">Book a Film / Free Preview</a>
+        </div>
+      </div>
+      <div class="scroll-bar" id="scroll-bar" aria-hidden="true"></div>
+    </header>
+
+    <main>
+      <section class="page-hero">
+        <div class="container">
+          <div class="page-hero__kicker">01 · Production Engineering</div>
+          <h1 class="page-hero__title">Code-driven 3D craft &amp; tactile sound</h1>
+          <p class="page-hero__lede">
+            Instead of blurry screen recordings or AI-hallucinated UI text, we engineer every scene directly in Three.js WebGL, HTML/CSS, and deterministic frame-accurate motion — giving you razor-sharp typography in 48 hours.
+          </p>
+        </div>
+      </section>
+
+      <section class="case-section">
+        <div class="container">
+          <div class="stills-grid">
+            <figure class="plate">
+              <div class="plate__media">
+                <img class="plate__img" src="assets/cinema3d-macbook.jpg" alt="Sunlit 3D MacBook Pro displaying real product interface" width="1920" height="1080" />
+              </div>
+              <figcaption class="plate__cap">
+                <span>Real 3D Space-Black MacBook Pro geometry with high-DPI Retina UI textures and camera zoom-dive</span>
+              </figcaption>
+            </figure>
+
+            <figure class="plate">
+              <div class="plate__media">
+                <img class="plate__img" src="assets/lumaevent-poster.jpg" alt="Warm sunlit 3D Titanium iPhone showing live mobile photo app" width="1920" height="1080" />
+              </div>
+              <figcaption class="plate__cap">
+                <span>Custom studio lighting rigs matched to your brand — from obsidian dev tools to warm lifestyle cream</span>
+              </figcaption>
+            </figure>
+          </div>
+
+          <div class="section-head" style="margin-top: var(--space-3xl);">
+            <h2 class="section-head__title">Four pillars of every master</h2>
+            <p class="section-head__note">Built around how technical buyers actually watch launch videos on X and Product Hunt — often muted on mobile first.</p>
+          </div>
+
+          <dl class="sheet">
+            <div class="sheet__row">
+              <dt class="sheet__label">01 · Single Focal Point</dt>
+              <dd class="sheet__val">One action moves per beat. We punch in 2.2× on your real buttons, diffs, and charts so every word stays legible on a 6-inch phone.</dd>
+            </div>
+            <div class="sheet__row">
+              <dt class="sheet__label">02 · Exponential Pacing</dt>
+              <dd class="sheet__val">Zero logo-intro fluff. Frame 0 opens on the pain or hook, accelerates through 1.8–2.4s UI proofs, and climaxes with sub-second beat cuts.</dd>
+            </div>
+            <div class="sheet__row">
+              <dt class="sheet__label">03 · Real WebGL Hardware</dt>
+              <dd class="sheet__val">True 3D MacBook Pro and Titanium iPhone models with physically based reflections, GLSL backdrops, and seamless camera dives into your UI.</dd>
+            </div>
+            <div class="sheet__row">
+              <dt class="sheet__label">04 · Bespoke Audio &amp; Foley</dt>
+              <dd class="sheet__val">Every film model uses a distinct commercially cleared soundtrack genre paired with frame-accurate keystrokes, clicks, whooshes, and -14 LUFS mastering.</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+      <section class="index-section reveal" aria-labelledby="tech-compare-heading">
+        <div class="container">
+          <div class="section-head">
+            <h2 id="tech-compare-heading" class="section-head__title">How FrameShip compares</h2>
+            <p class="section-head__note">Why code-driven 3D motion hits the sweet spot between $10k agencies, DIY screen recorders, and pure AI video generators.</p>
+          </div>
+
+          <div class="table-scroll">
+            <table class="compare-table">
+              <thead>
+                <tr>
+                  <th>Dimension</th>
+                  <th class="is-featured">FrameShip (Code-Driven 3D)</th>
+                  <th>Traditional Motion Agency</th>
+                  <th>DIY Screen Recorder</th>
+                  <th>Pure AI Video Generator</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th>Typical Cost</th>
+                  <td class="is-featured"><span class="compare-check">$199 – $499</span></td>
+                  <td>$3,000 – $15,000+</td>
+                  <td>$0 – $50 / mo</td>
+                  <td>$20 – $100 / mo</td>
+                </tr>
+                <tr>
+                  <th>Turnaround</th>
+                  <td class="is-featured"><span class="compare-check">48 hours</span></td>
+                  <td>2 – 4 weeks</td>
+                  <td>Your own weekend</td>
+                  <td>Minutes (heavy retries)</td>
+                </tr>
+                <tr>
+                  <th>Real UI &amp; Text Sharpness</th>
+                  <td class="is-featured"><span class="compare-check">Pixel-perfect DOM &amp; vector</span></td>
+                  <td>Pixel-perfect (manual AE)</td>
+                  <td>Depends on zoom / blur</td>
+                  <td>Garbled text &amp; warped UI</td>
+                </tr>
+                <tr>
+                  <th>3D Hardware &amp; Camera Dives</th>
+                  <td class="is-featured"><span class="compare-check">Native Three.js WebGL</span></td>
+                  <td>Blender / C4D (slow render)</td>
+                  <td>Flat 2D cursor zoom only</td>
+                  <td>Inconsistent geometry</td>
+                </tr>
+                <tr>
+                  <th>Sound &amp; Beat-Locked Foley</th>
+                  <td class="is-featured"><span class="compare-check">Included (-14 LUFS master)</span></td>
+                  <td>Included or add-on</td>
+                  <td>None / manual edit</td>
+                  <td>Generic or silent</td>
+                </tr>
+                <tr>
+                  <th>Meetings Required</th>
+                  <td class="is-featured"><span class="compare-check">Zero (100% async)</span></td>
+                  <td>3 – 5 calls</td>
+                  <td>Self-serve</td>
+                  <td>Self-serve</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section class="cta-band">
+        <div class="container cta-band__inner">
+          <div>
+            <h2 class="cta-band__title">See all 4 film models in action</h2>
+            <p class="cta-band__sub">Watch four completely separate concepts — each with its own visual grammar and soundtrack.</p>
+          </div>
+          <div class="cta-band__actions">
+            <a class="btn btn--primary" href="work.html">Explore Selected Films →</a>
+            <a class="btn" href="pricing.html">View Pricing</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer" style="padding-block: var(--space-xl);">
+      <div class="container">
+        <div class="colophon" style="margin-top: 0; border-top: 0; padding-top: 0;">
+          <span class="colophon__brand"><span>FrameShip Studio · Run by Andy · Working async worldwide</span></span>
+          <span><a href="mailto:tamlokyan0204@gmail.com">tamlokyan0204@gmail.com</a></span>
+        </div>
+      </div>
+    </footer>
+    <script src="shared.js"></script>
+  </body>
+</html>

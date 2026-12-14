@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Book a Launch Film or Free 10s Preview — FrameShip Studio</title>
+    <meta name="description" content="Drop your product URL to request a free 10-second custom 3D preview or book your 48-hour SaaS launch film directly with Andy." />
+    <link rel="icon" type="image/svg+xml" href="assets/logo.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Extra+Condensed:wght@200;400&family=Barlow:wght@300;400&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-nav">
+      <div class="container site-nav__inner">
+        <a class="brand-lockup" href="index.html" aria-label="FrameShip home">
+          <svg class="brand-mark" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+            <g class="brand-mark__frame" stroke="currentColor" stroke-width="4" stroke-linecap="square">
+              <path d="M10 22V10H22" /><path d="M42 10H54V22" /><path d="M54 42V54H42" /><path d="M22 54H10V42" />
+            </g>
+            <path class="brand-mark__play" d="M25 20L45 32L25 44V20Z" fill="var(--color-accent)" />
+          </svg>
+          <span class="wordmark">FrameShip</span>
+        </a>
+        <nav class="nav-links" aria-label="Primary">
+          <a class="nav-link" href="craft.html">3D Craft</a>
+          <a class="nav-link" href="work.html">Selected Films</a>
+          <a class="nav-link" href="process.html">48h Process</a>
+          <a class="nav-link" href="pricing.html">Pricing</a>
+          <a class="nav-link" href="faq.html">FAQ</a>
+        </nav>
+        <div class="nav-right">
+          <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-expanded="false" aria-controls="mobile-drawer">Menu</button>
+          <a class="btn btn--primary" href="book.html" aria-current="page"><span>Book a film</span></a>
+        </div>
+      </div>
+      <div class="mobile-drawer" id="mobile-drawer" hidden>
+        <div class="container mobile-drawer__inner">
+          <a class="mobile-drawer__link" href="index.html">Home</a>
+          <a class="mobile-drawer__link" href="craft.html">3D Craft</a>
+          <a class="mobile-drawer__link" href="work.html">Selected Films &amp; Models</a>
+          <a class="mobile-drawer__link" href="process.html">48h Process</a>
+          <a class="mobile-drawer__link" href="pricing.html">Pricing &amp; Comparison</a>
+          <a class="mobile-drawer__link" href="faq.html">FAQ &amp; Studio</a>
+          <a class="mobile-drawer__link" href="book.html" aria-current="page">Book a Film / Free Preview</a>
+        </div>
+      </div>
+      <div class="scroll-bar" id="scroll-bar" aria-hidden="true"></div>
+    </header>
+
+    <main>
+      <section class="site-footer" style="border-top: 0; padding-block: var(--space-2xl) var(--space-3xl);">
+        <div class="container">
+          <div class="close-grid">
+            <div class="close-letter">
+              <div class="page-hero__kicker">Direct Booking · Zero Meetings</div>
+              <h1 class="close-letter__title">Start your 48-hour launch film</h1>
+              <p class="close-letter__body">
+                Want to test our craft first? Select “Free 10-second custom teaser” — send your product URL and we cut a custom preview in your real UI and brand colours before you commit.
+              </p>
+
+              <dl class="about-facts" style="margin-top: var(--space-md);">
+                <div class="about-facts__row">
+                  <dt class="about-facts__label">Response Time</dt>
+                  <dd class="about-facts__val">Within 12 hours</dd>
+                </div>
+                <div class="about-facts__row">
+                  <dt class="about-facts__label">Payment Protection</dt>
+                  <dd class="about-facts__val">50% start · 50% on approval</dd>
+                </div>
+                <div class="about-facts__row">
+                  <dt class="about-facts__label">Methods</dt>
+                  <dd class="about-facts__val">PayPal · Wise · Contra</dd>
+                </div>
+              </dl>
+
+              <div class="contact-lines">
+                <div class="contact-row">
+                  <a class="contact-link" href="mailto:tamlokyan0204@gmail.com?subject=Launch%20Film%20Inquiry">
+                    <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="2" y="4" width="20" height="16" /><polyline points="22 6 12 13 2 6" /></svg>
+                    <span class="contact-link__label">Email</span>
+                    <span class="contact-link__value">tamlokyan0204@gmail.com</span>
+                  </a>
+                  <button type="button" class="btn btn--quiet" data-copy-email>Copy email</button>
+                </div>
+              </div>
+            </div>
+
+            <form class="enquiry-form" id="enquiry-form" action="https://formsubmit.co/ajax/tamlokyan0204@gmail.com" method="POST">
+              <input type="hidden" name="_subject" value="New FrameShip Studio Inquiry" />
+              <input type="hidden" name="_captcha" value="false" />
+              <div class="field">
+                <label for="f-email">Your email</label>
+                <input id="f-email" name="email" type="email" placeholder="founder@yourproduct.com" required />
+              </div>
+              <div class="field">
+                <label for="f-url">Product URL</label>
+                <input id="f-url" name="url" type="url" placeholder="https://yourproduct.com" required />
+              </div>
+              <div class="field">
+                <label for="f-plan">Package</label>
+                <select id="f-plan" name="plan">
+                  <option value="Free 10-second custom teaser">Free 10-second custom teaser</option>
+                  <option value="Launch Teaser ($199)">Launch Teaser ($199)</option>
+                  <option value="Full Launch Film ($299)" selected>Full Launch Film ($299)</option>
+                  <option value="Launch Bundle ($499)">Launch Bundle ($499)</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="f-model">Preferred film model</label>
+                <select id="f-model" name="model">
+                  <option value="Recommend the best fit for my product">Recommend the best fit for my product</option>
+                  <option value="Model 01 — 3D Hardware Cinema">Model 01 — 3D Hardware Cinema</option>
+                  <option value="Model 02 — Interactive UI Narrative">Model 02 — Interactive UI Narrative</option>
+                  <option value="Model 03 — Editorial Kinetic & Data">Model 03 — Editorial Kinetic &amp; Data</option>
+                  <option value="Model 04 — Mobile-First Social Story">Model 04 — Mobile-First Social Story</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="f-notes">Launch date and 2–3 key features</label>
+                <textarea id="f-notes" name="notes" placeholder="Launching on Product Hunt next Tuesday. Key moment: 1-click deployment and live latency graph."></textarea>
+              </div>
+              <button type="submit" class="btn btn--primary" id="submit-btn">
+                <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="22" y1="2" x2="11" y2="13" /><polygon points="22 2 15 22 11 13 2 9 22 2" /></svg>
+                <span id="submit-label">Send request directly</span>
+              </button>
+              <p class="form-status" id="delivery-hint" role="status" aria-live="polite">
+                Submits straight to Andy's inbox — replies within 12 hours, zero meetings required.
+              </p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer" style="padding-block: var(--space-xl);">
+      <div class="container">
+        <div class="colophon" style="margin-top: 0; border-top: 0; padding-top: 0;">
+          <span class="colophon__brand"><span>FrameShip Studio · Run by Andy · Working async worldwide</span></span>
+          <span><a href="index.html">← Back to Home</a></span>
+        </div>
+      </div>
+    </footer>
+    <script src="shared.js"></script>
+  </body>
+</html>

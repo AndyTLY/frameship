@@ -3,15 +3,15 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>FrameShip, SaaS Launch Films in 48 Hours</title>
+    <title>FrameShip — SaaS Launch Films in 48 Hours</title>
     <meta
       name="description"
-      content="3D WebGL and motion-led product launch films built from your real interface, delivered in 48 hours for Product Hunt and X."
+      content="Code-driven 3D WebGL and motion-led product launch films built from your real interface, delivered in 48 hours for Product Hunt and X."
     />
     <meta property="og:title" content="FrameShip — SaaS Launch Films in 48 Hours" />
     <meta
       property="og:description"
-      content="3D product launch films built from your real interface, delivered in 48 hours from $199."
+      content="Four distinct SaaS launch film models built from your real interface, delivered in 48 hours from $199."
     />
     <meta property="og:image" content="https://andytly.github.io/frameship/assets/cinema3d-poster.jpg" />
     <meta name="twitter:card" content="summary_large_image" />
@@ -28,7 +28,7 @@
   <body>
     <header class="site-nav">
       <div class="container site-nav__inner">
-        <a class="brand-lockup" href="#top" aria-label="FrameShip home">
+        <a class="brand-lockup" href="index.html" aria-label="FrameShip home">
           <svg class="brand-mark" viewBox="0 0 64 64" fill="none" aria-hidden="true">
             <g class="brand-mark__frame" stroke="currentColor" stroke-width="4" stroke-linecap="square">
               <path d="M10 22V10H22" />
@@ -41,18 +41,32 @@
           <span class="wordmark">FrameShip</span>
         </a>
         <nav class="nav-links" aria-label="Primary">
-          <a class="nav-link" href="#case">3D Craft</a>
-          <a class="nav-link" href="#work">Selected films</a>
-          <a class="nav-link" href="#process">48h Process</a>
-          <a class="nav-link" href="#pricing">Pricing</a>
-          <a class="nav-link" href="#faq">FAQ</a>
+          <a class="nav-link" href="craft.html">3D Craft</a>
+          <a class="nav-link" href="work.html">Selected Films</a>
+          <a class="nav-link" href="process.html">48h Process</a>
+          <a class="nav-link" href="pricing.html">Pricing</a>
+          <a class="nav-link" href="faq.html">FAQ</a>
         </nav>
-        <a class="btn btn--primary" href="#contact">
-          <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-            <polygon points="6 4 20 12 6 20 6 4" />
-          </svg>
-          <span>Book a film</span>
-        </a>
+        <div class="nav-right">
+          <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-expanded="false" aria-controls="mobile-drawer">Menu</button>
+          <a class="btn btn--primary" href="book.html">
+            <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <polygon points="6 4 20 12 6 20 6 4" />
+            </svg>
+            <span>Book a film</span>
+          </a>
+        </div>
+      </div>
+      <div class="mobile-drawer" id="mobile-drawer" hidden>
+        <div class="container mobile-drawer__inner">
+          <a class="mobile-drawer__link" href="index.html" aria-current="page">Home</a>
+          <a class="mobile-drawer__link" href="craft.html">3D Craft</a>
+          <a class="mobile-drawer__link" href="work.html">Selected Films &amp; Models</a>
+          <a class="mobile-drawer__link" href="process.html">48h Process</a>
+          <a class="mobile-drawer__link" href="pricing.html">Pricing &amp; Comparison</a>
+          <a class="mobile-drawer__link" href="faq.html">FAQ &amp; Studio</a>
+          <a class="mobile-drawer__link" href="book.html">Book a Film / Free Preview</a>
+        </div>
       </div>
       <div class="scroll-bar" id="scroll-bar" aria-hidden="true"></div>
     </header>
@@ -63,14 +77,14 @@
           <div class="hero__copy">
             <h1 id="hero-heading" class="hero__title">Launch films in 48 hours</h1>
             <p class="hero__lede">
-              3D product launch films built from your real interface for Product Hunt.
+              Four distinct launch-film models engineered from your real SaaS interface — 3D hardware, live UI micro-interactions, Swiss data motion, and mobile social cuts.
             </p>
             <div class="hero__actions">
-              <a class="btn btn--primary" href="#contact">
+              <a class="btn btn--primary" href="book.html">
                 <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
                   <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" />
                 </svg>
-                <span>Book a launch film</span>
+                <span>Request free 10s preview</span>
               </a>
               <button type="button" class="btn" id="open-theater-btn">
                 <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
@@ -104,17 +118,9 @@
               </span>
               <div class="reel-controls">
                 <button type="button" class="btn btn--quiet" id="hero-toggle-play">
-                  <svg class="ico ico--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                    <rect x="6" y="4" width="4" height="16" />
-                    <rect x="14" y="4" width="4" height="16" />
-                  </svg>
                   <span id="hero-play-label">Pause</span>
                 </button>
                 <button type="button" class="btn btn--quiet" id="hero-toggle-mute">
-                  <svg class="ico ico--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                    <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" />
-                    <path d="M15.54 8.46a5 5 0 0 1 0 7.07" />
-                  </svg>
                   <span id="hero-mute-label">Sound on</span>
                 </button>
               </div>
@@ -126,546 +132,184 @@
       <div class="chapter-band" role="group" aria-label="Jump to showreel scene">
         <div class="container chapter-grid">
           <button type="button" class="chapter-btn" data-seek="0.95" aria-pressed="true">
-            <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="M12 3a9 9 0 0 0 0 18" /></svg>
             <span>Before → Offer Hook</span>
           </button>
           <button type="button" class="chapter-btn" data-seek="3.2" aria-pressed="false">
-            <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 2l9 5v10l-9 5-9-5V7l9-5z" /><path d="M12 22V12M21 7l-9 5-9-5" /></svg>
             <span>3D MacBook Dive</span>
           </button>
           <button type="button" class="chapter-btn" data-seek="6.2" aria-pressed="false">
-            <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="4" width="18" height="16" /><polyline points="8 10 11 13 8 16" /><line x1="13" y1="16" x2="16" y2="16" /></svg>
             <span>Macro UI &amp; Formats</span>
           </button>
           <button type="button" class="chapter-btn" data-seek="11.2" aria-pressed="false">
-            <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="6" y="2" width="12" height="20" /><line x1="10" y1="18" x2="14" y2="18" /></svg>
             <span>iPhone &amp; Offer Cuts</span>
           </button>
         </div>
       </div>
 
-      <section id="case" class="case-section reveal" aria-labelledby="case-heading">
+      <!-- Concise 4-Model Preview pointing to dedicated work.html -->
+      <section class="case-section reveal" aria-labelledby="models-preview-heading">
         <div class="container">
           <div class="section-head">
-            <h2 id="case-heading" class="section-head__title">3D hardware and live UI craft</h2>
+            <h2 id="models-preview-heading" class="section-head__title">Four distinct film models — zero recycled templates</h2>
             <p class="section-head__note">
-              WebGL 3D MacBook and Titanium iPhone sequences paired with macro product micro-interactions, cut to a 138 BPM score.
+              Every product deserves its own visual grammar and soundtrack. Explore all four studio models and compare them side by side.
             </p>
           </div>
 
-          <div class="stills-grid">
-            <figure class="plate">
-              <div class="plate__media">
-                <img
-                  class="plate__img"
-                  src="assets/cinema3d-macbook.jpg"
-                  alt="Real 3D MacBook Pro orbiting in dark studio lighting with live animated launch velocity interface"
-                  width="1920"
-                  height="1080"
-                  loading="lazy"
-                />
+          <div class="model-grid">
+            <article class="model-card">
+              <div class="model-card__media">
+                <video src="assets/cinema3d-reel.mp4" poster="assets/cinema3d-poster.jpg" controls playsinline preload="metadata"></video>
               </div>
-              <figcaption class="plate__cap">
-                <svg class="ico ico--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="4" width="18" height="12" /><line x1="2" y1="20" x2="22" y2="20" /></svg>
-                <span>Frame 01, 3D MacBook Pro orbit with live UI texture</span>
-              </figcaption>
-            </figure>
-
-            <figure class="plate">
-              <div class="plate__media">
-                <img
-                  class="plate__img"
-                  src="assets/cinema3d-iphone.jpg"
-                  alt="Real 3D Titanium iPhone spinning in studio light showing live Product Hunt toast and revenue wave"
-                  width="1920"
-                  height="1080"
-                  loading="lazy"
-                />
-              </div>
-              <figcaption class="plate__cap">
-                <svg class="ico ico--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="6" y="2" width="12" height="20" /><line x1="10" y1="18" x2="14" y2="18" /></svg>
-                <span>Frame 02, 3D Titanium iPhone spin with revenue wave</span>
-              </figcaption>
-            </figure>
-          </div>
-
-          <dl class="sheet">
-            <div class="sheet__row">
-              <dt class="sheet__label">
-                <svg class="ico ico--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="2" y="4" width="20" height="16" /><path d="M2 10h20" /></svg>
-                <span>Format</span>
-              </dt>
-              <dd class="sheet__val">1920 by 1080 at 30 frames per second</dd>
-            </div>
-            <div class="sheet__row">
-              <dt class="sheet__label">
-                <svg class="ico ico--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 2l9 5v10l-9 5-9-5V7l9-5z" /></svg>
-                <span>Engine</span>
-              </dt>
-              <dd class="sheet__val">Three.js WebGL optical glass and 3D hardware models</dd>
-            </div>
-            <div class="sheet__row">
-              <dt class="sheet__label">
-                <svg class="ico ico--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M9 18V5l12-2v13" /><circle cx="6" cy="18" r="3" /><circle cx="18" cy="16" r="3" /></svg>
-                <span>Audio</span>
-              </dt>
-              <dd class="sheet__val">Beat-locked 138 BPM score with sub-bass impacts</dd>
-            </div>
-            <div class="sheet__row">
-              <dt class="sheet__label">
-                <svg class="ico ico--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9" /><polyline points="12 7 12 12 16 14" /></svg>
-                <span>Turnaround</span>
-              </dt>
-              <dd class="sheet__val">48 hours from brief and screenshots</dd>
-            </div>
-          </dl>
-        </div>
-      </section>
-
-      <section id="work" class="index-section reveal" aria-labelledby="work-heading">
-        <div class="container">
-          <div class="section-head">
-            <h2 id="work-heading" class="section-head__title">Selected films</h2>
-            <p class="section-head__note">
-              Pick any piece to play with sound. Built across developer tools, B2B security, macOS apps, and consumer SaaS (unofficial spec &amp; concept demos).
-            </p>
-          </div>
-
-          <div class="work-index" role="group" aria-label="Film selector">
-            <button
-              type="button"
-              class="work-row"
-              data-film-src="assets/cinema3d-reel.mp4"
-              data-film-poster="assets/cinema3d-poster.jpg"
-              data-film-title="FrameShip v4 flagship reel"
-              data-film-desc="Twenty-second commercial showcase moving from static-page pain to 3D MacBook dive, live macro UI, iPhone lift, and 48-hour flat-rate offer."
-              aria-pressed="true"
-            >
-              <span class="work-row__num">01</span>
-              <span class="work-row__title">FrameShip v4</span>
-              <span class="work-row__kind">3D launch film commercial reel</span>
-              <span class="work-row__runtime">20 seconds</span>
-              <span class="work-row__state">Selected</span>
-            </button>
-
-            <button
-              type="button"
-              class="work-row"
-              data-film-src="assets/kinetix-launch.mp4"
-              data-film-poster="assets/kinetix-poster.jpg"
-              data-film-title="Kinetix launch film"
-              data-film-desc="Five-scene developer film moving from outage alerts to live code patch and recovery telemetry."
-              aria-pressed="false"
-            >
-              <span class="work-row__num">02</span>
-              <span class="work-row__title">Kinetix</span>
-              <span class="work-row__kind">Developer UI walkthrough film</span>
-              <span class="work-row__runtime">28 seconds</span>
-              <span class="work-row__state">Play</span>
-            </button>
-
-            <button
-              type="button"
-              class="work-row"
-              data-film-src="previews/agentscm.mp4"
-              data-film-poster="previews/agentscm-poster.jpg"
-              data-film-title="AgentSCM spec teaser (unofficial concept)"
-              data-film-desc="AI coding-agent dev tool · Before/After shatter, 3D MacBook zoom-dive, live macro CTA, and kinetic purple cuts."
-              aria-pressed="false"
-            >
-              <span class="work-row__num">03</span>
-              <span class="work-row__title">AgentSCM (Spec)</span>
-              <span class="work-row__kind">AI DevTools · 10s 3D spec teaser</span>
-              <span class="work-row__runtime">10 seconds</span>
-              <span class="work-row__state">Play</span>
-            </button>
-
-            <button
-              type="button"
-              class="work-row"
-              data-film-src="previews/nearauth.mp4"
-              data-film-poster="previews/nearauth-poster.jpg"
-              data-film-title="NearAuth.ai spec teaser (unofficial concept)"
-              data-film-desc="B2B continuous authentication SaaS · Turning a text-heavy security page into a 3D hardware + proximity-proof launch teaser."
-              aria-pressed="false"
-            >
-              <span class="work-row__num">04</span>
-              <span class="work-row__title">NearAuth.ai (Spec)</span>
-              <span class="work-row__kind">B2B Security · 10s 3D spec teaser</span>
-              <span class="work-row__runtime">10 seconds</span>
-              <span class="work-row__state">Play</span>
-            </button>
-
-            <button
-              type="button"
-              class="work-row"
-              data-film-src="previews/arklet.mp4"
-              data-film-poster="previews/arklet-poster.jpg"
-              data-film-title="Arklet spec teaser (unofficial concept)"
-              data-film-desc="Native macOS encrypted backup app · Daylight Apple-blue 3D MacBook showcase built directly from the live landing page."
-              aria-pressed="false"
-            >
-              <span class="work-row__num">05</span>
-              <span class="work-row__title">Arklet (Spec)</span>
-              <span class="work-row__kind">macOS App · 10s 3D spec teaser</span>
-              <span class="work-row__runtime">10 seconds</span>
-              <span class="work-row__state">Play</span>
-            </button>
-
-            <button
-              type="button"
-              class="work-row"
-              data-film-src="previews/candiddrop.mp4"
-              data-film-poster="previews/candiddrop-poster.jpg"
-              data-film-title="CandidDrop spec teaser (unofficial concept)"
-              data-film-desc="Event QR photo SaaS · Warm candlelight palette matched into a crisp 10-second social launch cut."
-              aria-pressed="false"
-            >
-              <span class="work-row__num">06</span>
-              <span class="work-row__title">CandidDrop (Spec)</span>
-              <span class="work-row__kind">Consumer SaaS · 10s 3D spec teaser</span>
-              <span class="work-row__runtime">10 seconds</span>
-              <span class="work-row__state">Play</span>
-            </button>
-          </div>
-
-          <div class="preview-stage">
-            <div class="reel-frame">
-              <video
-                id="index-player"
-                src="assets/cinema3d-reel.mp4"
-                poster="assets/cinema3d-poster.jpg"
-                controls
-                playsinline
-                preload="metadata"
-              ></video>
-            </div>
-            <div class="preview-meta">
-              <h3 id="preview-title" class="preview-meta__title">FrameShip v4 flagship reel</h3>
-              <p id="preview-desc" class="preview-meta__desc">
-                Twenty-second commercial showcase moving from static-page pain to 3D MacBook dive, live macro UI, iPhone lift, and 48-hour flat-rate offer.
-              </p>
-              <a class="btn" href="#contact">Request free teaser</a>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section id="process" class="process-section reveal" aria-labelledby="process-heading">
-        <div class="container">
-          <div class="section-head">
-            <h2 id="process-heading" class="section-head__title">Brief to master in 48 hours</h2>
-            <p class="section-head__note">
-              Zero discovery calls or three-week agency back-and-forth. Built asynchronously from your live interface.
-            </p>
-          </div>
-
-          <div class="process-grid">
-            <article class="process-step">
-              <div class="process-step__meta">
-                <span>Step 01</span>
-                <span>2 minutes</span>
-              </div>
-              <h3 class="process-step__title">Drop your URL &amp; brief</h3>
-              <p class="process-step__body">
-                Send your product link, key screens (or staging access), and the 2–3 moments you want founders or buyers to remember.
-              </p>
-            </article>
-
-            <article class="process-step">
-              <div class="process-step__meta">
-                <span>Step 02</span>
-                <span>Within 24h</span>
-              </div>
-              <h3 class="process-step__title">Review watermarked cut</h3>
-              <p class="process-step__body">
-                Watch a full 1080p cut with 3D device choreography, macro UI animation, licensed music, and tactile SFX. Send timestamped tweaks.
-              </p>
-            </article>
-
-            <article class="process-step">
-              <div class="process-step__meta">
-                <span>Step 03</span>
-                <span>Within 48h</span>
-              </div>
-              <h3 class="process-step__title">Ship launch-ready masters</h3>
-              <p class="process-step__body">
-                Approve your revisions, settle the remaining 50%, and receive clean 16:9, 1:1, and 9:16 MP4 files ready for Product Hunt and X.
-              </p>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <section id="pricing" class="well grained reveal" aria-labelledby="pricing-heading">
-        <div class="container">
-          <div class="section-head">
-            <h2 id="pricing-heading" class="section-head__title">Founding client pricing</h2>
-            <p class="section-head__note">
-              Introductory flat rates while we build our first three public client case studies. Code-driven 3D instead of 3-week agency retainers — half to start, balance on approval.
-            </p>
-          </div>
-
-          <div class="pricing-grid">
-            <article class="tier">
-              <div class="tier__top">
-                <div class="tier__head">
-                  <h3 class="tier__name">Launch Teaser</h3>
-                  <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" /></svg>
+              <div class="model-card__body">
+                <div class="model-card__top">
+                  <span class="model-card__id">Model 01 · 3D Hardware Cinema</span>
+                  <span class="model-card__runtime">20s · Electronic Anthem</span>
                 </div>
-                <div class="tier__price">$199</div>
-                <p class="tier__note">Fast cut for X and Product Hunt.</p>
-                <ul class="tier__list">
-                  <li><svg class="ico ico--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg><span>25 to 30 seconds in 16:9</span></li>
-                  <li><svg class="ico ico--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg><span>3D device orbits and kinetic type</span></li>
-                  <li><svg class="ico ico--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg><span>Licensed music and UI SFX</span></li>
-                  <li><svg class="ico ico--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg><span>One revision within 48 hours</span></li>
-                </ul>
+                <h3 class="model-card__title">FrameShip v4 Showreel</h3>
+                <p class="model-card__desc">Sunlit 3D MacBook dive, liquid-silk Titanium iPhone, and 0.76s acceleration cuts for flagship launches.</p>
               </div>
-              <a class="btn" href="#contact" data-pick-plan="Launch Teaser ($199)">Choose Launch Teaser</a>
             </article>
 
-            <article class="tier tier--featured">
-              <div class="tier__top">
-                <div class="tier__head">
-                  <h3 class="tier__name">Full Launch Film</h3>
-                  <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 2l9 5v10l-9 5-9-5V7l9-5z" /><path d="M12 22V12" /></svg>
-                </div>
-                <div class="tier__price">$299</div>
-                <p class="tier__note">Complete product narrative for launch day.</p>
-                <ul class="tier__list">
-                  <li><svg class="ico ico--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg><span>45 to 60 seconds in 16:9 and 1:1</span></li>
-                  <li><svg class="ico ico--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg><span>3D hardware, macro UI, and proof moments</span></li>
-                  <li><svg class="ico ico--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg><span>Licensed score and optional voice</span></li>
-                  <li><svg class="ico ico--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg><span>Two revisions within 48 hours</span></li>
-                </ul>
+            <article class="model-card">
+              <div class="model-card__media">
+                <video src="assets/kinetix-launch.mp4" poster="assets/kinetix-poster.jpg" controls playsinline preload="metadata"></video>
               </div>
-              <a class="btn btn--primary" href="#contact" data-pick-plan="Full Launch Film ($299)">Choose Full Launch Film</a>
+              <div class="model-card__body">
+                <div class="model-card__top">
+                  <span class="model-card__id">Model 02 · Interactive UI Narrative</span>
+                  <span class="model-card__runtime">28s · Analog Synthwave</span>
+                </div>
+                <h3 class="model-card__title">Kinetix DevOps Film</h3>
+                <p class="model-card__desc">Dark developer workflow: incident alert → trace waterfall → live code diff patch → recovery telemetry.</p>
+              </div>
             </article>
 
-            <article class="tier">
-              <div class="tier__top">
-                <div class="tier__head">
-                  <h3 class="tier__name">Launch Bundle</h3>
-                  <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><polygon points="12 2 2 7 12 12 22 7 12 2" /><polyline points="2 17 12 22 22 17" /><polyline points="2 12 12 17 22 12" /></svg>
-                </div>
-                <div class="tier__price">$499</div>
-                <p class="tier__note">Flagship film plus a week of clips.</p>
-                <ul class="tier__list">
-                  <li><svg class="ico ico--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg><span>60-second flagship launch film</span></li>
-                  <li><svg class="ico ico--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg><span>Three 15-second X and LinkedIn cuts</span></li>
-                  <li><svg class="ico ico--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg><span>Clean textless and vertical exports</span></li>
-                  <li><svg class="ico ico--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg><span>Priority turnaround and two revisions</span></li>
-                </ul>
+            <article class="model-card">
+              <div class="model-card__media">
+                <video src="assets/vaultmesh-editorial.mp4" poster="assets/vaultmesh-poster.jpg" controls playsinline preload="metadata"></video>
               </div>
-              <a class="btn" href="#contact" data-pick-plan="Launch Bundle ($499)">Choose Launch Bundle</a>
+              <div class="model-card__body">
+                <div class="model-card__top">
+                  <span class="model-card__id">Model 03 · Editorial Kinetic &amp; Data</span>
+                  <span class="model-card__runtime">18s · Dry 808 Percussion</span>
+                </div>
+                <h3 class="model-card__title">VaultMesh Security Film</h3>
+                <p class="model-card__desc">Swiss porcelain grid, live Zero-Trust network topology, latency drop curve, and 3-line SDK proof.</p>
+              </div>
+            </article>
+
+            <article class="model-card">
+              <div class="model-card__media">
+                <video src="assets/lumaevent-mobile.mp4" poster="assets/lumaevent-poster.jpg" controls playsinline preload="metadata"></video>
+              </div>
+              <div class="model-card__body">
+                <div class="model-card__top">
+                  <span class="model-card__id">Model 04 · Mobile-First Social Story</span>
+                  <span class="model-card__runtime">16s · Minimal Rhodes House</span>
+                </div>
+                <h3 class="model-card__title">LumaEvent Mobile Film</h3>
+                <p class="model-card__desc">Warm cream palette, sunlit 3D Titanium iPhone with live photo cascade &amp; selfie-match toast for consumer apps.</p>
+              </div>
             </article>
           </div>
 
-          <p class="pricing-foot">
-            PayPal invoice, Wise, or Contra escrow in USD. Standard studio rates ($349 / $599 / $999) apply once our first three public case studies ship.
-          </p>
-        </div>
-      </section>
-
-      <section id="faq" class="faq-section reveal" aria-labelledby="faq-heading">
-        <div class="container">
-          <div class="section-head">
-            <h2 id="faq-heading" class="section-head__title">Common questions</h2>
-            <p class="section-head__note">
-              Straight answers on turnaround, revisions, and payment before you book.
-            </p>
-          </div>
-
-          <div class="faq-list">
-            <details class="faq-item" open>
-              <summary>Can I see a sample for my product before paying?</summary>
-              <p class="faq-item__body">
-                Yes. Send your URL below and choose “Free 10-second custom teaser.” We cut a bespoke 3D preview in your real UI and brand colours before you commit a dollar.
-              </p>
-            </details>
-            <details class="faq-item">
-              <summary>Do we need a discovery call or lengthy brief?</summary>
-              <p class="faq-item__body">
-                No meetings required. Drop your live URL, any high-res screenshots or Figma frames you love, and the 2–3 features to spotlight. Everything runs cleanly over email.
-              </p>
-            </details>
-            <details class="faq-item">
-              <summary>How does payment and protection work?</summary>
-              <p class="faq-item__body">
-                50% upfront to start via PayPal invoice, Wise, or Contra escrow in USD. You review a full watermarked 1080p cut within 24 hours and only pay the remaining 50% once revisions are approved.
-              </p>
-            </details>
-            <details class="faq-item">
-              <summary>What formats and rights are included?</summary>
-              <p class="faq-item__body">
-                You own full commercial rights to publish everywhere — Product Hunt, X, LinkedIn, paid ads, and your homepage. All music and tactile SFX are commercially cleared (CC0 / licensed).
-              </p>
-            </details>
-            <details class="faq-item">
-              <summary>What if my product UI isn't public yet?</summary>
-              <p class="faq-item__body">
-                Staging URLs, Figma screens, or clean desktop screenshots work just as well. We sign NDAs on request and keep pre-launch builds completely private until your launch date.
-              </p>
-            </details>
+          <div style="margin-top: var(--space-xl); display: flex; flex-wrap: wrap; gap: var(--space-md);">
+            <a class="btn btn--primary" href="work.html">Compare all 4 film models →</a>
+            <a class="btn" href="pricing.html">Compare $199 / $299 / $499 packages</a>
           </div>
         </div>
       </section>
 
-      <section id="about" class="about-section reveal" aria-labelledby="about-heading">
+      <!-- Deep-Dive Directory Hub -->
+      <section class="index-section reveal" aria-labelledby="hub-heading">
         <div class="container">
           <div class="section-head">
-            <h2 id="about-heading" class="section-head__title">Behind FrameShip</h2>
+            <h2 id="hub-heading" class="section-head__title">Explore the studio</h2>
             <p class="section-head__note">
-              An independent studio built for founders who ship fast — direct with the maker, zero agency layers.
+              Every part of how FrameShip works has its own dedicated page — inspect the engineering, compare models, check exact turnaround hours, and review every deliverable before booking.
             </p>
           </div>
 
-          <div class="about-grid">
-            <div class="about-copy">
-              <p>
-                FrameShip is an independent launch-film studio run by Andy, focused exclusively on SaaS, AI, and developer tools.
-              </p>
-              <p>
-                Every film is engineered directly from your live interface using WebGL 3D and code-driven motion — sharper typography, tighter pacing, and 48-hour delivery without three-week agency retainers.
-              </p>
-              <p>
-                You communicate directly over email with the person animating and cutting your film, from first preview to launch-day masters.
-              </p>
-            </div>
+          <div class="hub-grid">
+            <a class="hub-card" href="craft.html">
+              <div>
+                <div class="hub-card__num">Page 01 · Engineering</div>
+                <h3 class="hub-card__title">3D Craft &amp; Pipeline</h3>
+                <p class="hub-card__body">See how our code-driven WebGL + HTML motion pipeline compares against 3-week agencies, screen recorders, and AI video generators.</p>
+              </div>
+              <span class="hub-card__cta">Read 3D Craft →</span>
+            </a>
 
-            <dl class="about-facts">
-              <div class="about-facts__row">
-                <dt class="about-facts__label">Maker</dt>
-                <dd class="about-facts__val">Andy · Direct with founder</dd>
+            <a class="hub-card" href="work.html">
+              <div>
+                <div class="hub-card__num">Page 02 · Portfolio</div>
+                <h3 class="hub-card__title">Selected Films &amp; Model Matrix</h3>
+                <p class="hub-card__body">Watch all four distinct film models with separate original soundtracks and compare pacing, visual grammar, and ideal product fit.</p>
               </div>
-              <div class="about-facts__row">
-                <dt class="about-facts__label">Craft</dt>
-                <dd class="about-facts__val">Code-driven 3D &amp; real UI</dd>
+              <span class="hub-card__cta">Explore Selected Films →</span>
+            </a>
+
+            <a class="hub-card" href="process.html">
+              <div>
+                <div class="hub-card__num">Page 03 · Workflow</div>
+                <h3 class="hub-card__title">48-Hour Async Process</h3>
+                <p class="hub-card__body">Hour-by-hour delivery schedule from brief to master, what you need to send (2 minutes), revision protocol, and NDA confidentiality.</p>
               </div>
-              <div class="about-facts__row">
-                <dt class="about-facts__label">Workflow</dt>
-                <dd class="about-facts__val">Working async worldwide</dd>
+              <span class="hub-card__cta">View 48h Process →</span>
+            </a>
+
+            <a class="hub-card" href="pricing.html">
+              <div>
+                <div class="hub-card__num">Page 04 · Packages</div>
+                <h3 class="hub-card__title">Pricing &amp; 12-Point Comparison</h3>
+                <p class="hub-card__body">Transparent founding client flat rates ($199 / $299 / $499) with a full side-by-side matrix of formats, revisions, sound, and rights.</p>
               </div>
-            </dl>
+              <span class="hub-card__cta">Compare Pricing →</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="cta-band">
+        <div class="container cta-band__inner">
+          <div>
+            <h2 class="cta-band__title">Want a free 10-second preview first?</h2>
+            <p class="cta-band__sub">Drop your URL and we cut a custom 3D teaser from your live interface before you commit.</p>
+          </div>
+          <div class="cta-band__actions">
+            <a class="btn btn--primary" href="book.html?plan=Free+10-second+custom+teaser">Request Free Preview</a>
+            <a class="btn" href="faq.html">Read FAQ &amp; Studio Note</a>
           </div>
         </div>
       </section>
     </main>
 
-    <footer id="contact" class="site-footer reveal">
+    <footer class="site-footer" style="padding-block: var(--space-xl);">
       <div class="container">
-        <div class="close-grid">
-          <div class="close-letter">
-            <h2 class="close-letter__title">Want a free 10-second preview first?</h2>
-            <p class="close-letter__body">
-              Send your product link and launch date. We cut a custom 3D teaser in your colours before you commit.
-            </p>
-            <div class="contact-lines">
-              <div class="contact-row">
-                <a class="contact-link" href="mailto:tamlokyan0204@gmail.com?subject=Launch%20Film%20Inquiry">
-                  <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="2" y="4" width="20" height="16" /><polyline points="22 6 12 13 2 6" /></svg>
-                  <span class="contact-link__label">Email</span>
-                  <span class="contact-link__value">tamlokyan0204@gmail.com</span>
-                </a>
-                <button type="button" class="btn btn--quiet" id="copy-email-btn">Copy email</button>
-              </div>
-            </div>
-          </div>
-
-          <form class="enquiry-form" id="enquiry-form" action="https://formsubmit.co/ajax/tamlokyan0204@gmail.com" method="POST">
-            <input type="hidden" name="_subject" value="New FrameShip Studio Inquiry" />
-            <input type="hidden" name="_captcha" value="false" />
-            <div class="field">
-              <label for="f-email">Your email</label>
-              <input id="f-email" name="email" type="email" placeholder="founder@yourproduct.com" required />
-            </div>
-            <div class="field">
-              <label for="f-url">Product URL</label>
-              <input id="f-url" name="url" type="url" placeholder="https://yourproduct.com" required />
-            </div>
-            <div class="field">
-              <label for="f-plan">Package</label>
-              <select id="f-plan" name="plan">
-                <option value="Free 10-second custom teaser">Free 10-second custom teaser</option>
-                <option value="Launch Teaser ($199)">Launch Teaser ($199)</option>
-                <option value="Full Launch Film ($299)" selected>Full Launch Film ($299)</option>
-                <option value="Launch Bundle ($499)">Launch Bundle ($499)</option>
-              </select>
-            </div>
-            <div class="field">
-              <label for="f-notes">Launch date and key feature</label>
-              <textarea id="f-notes" name="notes" placeholder="Launching on Product Hunt next week."></textarea>
-            </div>
-            <button type="submit" class="btn btn--primary" id="submit-btn">
-              <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="22" y1="2" x2="11" y2="13" /><polygon points="22 2 15 22 11 13 2 9 22 2" /></svg>
-              <span id="submit-label">Send request directly</span>
-            </button>
-            <p class="form-status" id="delivery-hint" role="status" aria-live="polite">
-              Submits straight to our inbox — replies within 12 hours, zero meetings required.
-            </p>
-          </form>
-        </div>
-
-        <div class="colophon">
+        <div class="colophon" style="margin-top: 0; border-top: 0; padding-top: 0;">
           <span class="colophon__brand">
             <svg class="ico" viewBox="0 0 64 64" fill="none" aria-hidden="true">
               <path d="M10 22V10H22M42 10H54V22M54 42V54H42M22 54H10V42" stroke="currentColor" stroke-width="5" stroke-linecap="square" />
               <path d="M25 20L45 32L25 44V20Z" fill="var(--color-accent)" />
             </svg>
-            <span>FrameShip Studio</span>
+            <span>FrameShip Studio · Run by Andy · Working async worldwide</span>
           </span>
-          <span>SaaS and AI product launch films</span>
+          <span><a href="mailto:tamlokyan0204@gmail.com">tamlokyan0204@gmail.com</a></span>
         </div>
       </div>
     </footer>
 
     <dialog class="theater-dialog" id="theater-dialog" aria-labelledby="theater-title">
       <div class="theater-dialog__bar">
-        <h3 id="theater-title" class="theater-dialog__title">FrameShip 3D Showreel</h3>
+        <h3 id="theater-title" class="theater-dialog__title">FrameShip v4 Flagship Showreel</h3>
         <button type="button" class="btn btn--quiet" id="close-theater-btn">Close</button>
       </div>
       <video id="theater-video" src="assets/cinema3d-reel.mp4" poster="assets/cinema3d-poster.jpg" controls playsinline></video>
     </dialog>
 
+    <script src="shared.js"></script>
     <script>
-      document.documentElement.classList.add("js");
-
-      // Scroll timeline scrub bar
-      const scrollBar = document.getElementById("scroll-bar");
-      function updateScrollBar() {
-        if (!scrollBar) return;
-        const max = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
-        const p = Math.max(0, Math.min(1, window.scrollY / max));
-        scrollBar.style.transform = `scaleX(${p})`;
-      }
-      window.addEventListener("scroll", updateScrollBar, { passive: true });
-      updateScrollBar();
-
-      // Progressive scroll reveal (elements already above fold stay visible immediately)
-      const reveals = document.querySelectorAll(".reveal");
-      if ("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-        const io = new IntersectionObserver(
-          (entries) => {
-            entries.forEach((entry) => {
-              if (entry.isIntersecting) {
-                entry.target.classList.remove("is-pending");
-                entry.target.classList.add("is-shown");
-                io.unobserve(entry.target);
-              }
-            });
-          },
-          { rootMargin: "0px 0px -8% 0px", threshold: 0.05 }
-        );
-        reveals.forEach((el) => {
-          if (el.getBoundingClientRect().top > window.innerHeight * 0.92) {
-            el.classList.add("is-pending");
-            io.observe(el);
-          }
-        });
-      }
-
-      // Hero reel controls
       const heroVideo = document.getElementById("hero-reel");
       const playBtn = document.getElementById("hero-toggle-play");
       const playLabel = document.getElementById("hero-play-label");
@@ -674,26 +318,19 @@
 
       if (heroVideo && playBtn && muteBtn) {
         playBtn.addEventListener("click", () => {
-          if (heroVideo.paused) {
-            heroVideo.play();
-            if (playLabel) playLabel.textContent = "Pause";
-          } else {
-            heroVideo.pause();
-            if (playLabel) playLabel.textContent = "Play";
-          }
+          if (heroVideo.paused) { heroVideo.play(); playLabel.textContent = "Pause"; }
+          else { heroVideo.pause(); playLabel.textContent = "Play"; }
         });
         muteBtn.addEventListener("click", () => {
           heroVideo.muted = !heroVideo.muted;
-          if (muteLabel) muteLabel.textContent = heroVideo.muted ? "Sound on" : "Mute";
+          muteLabel.textContent = heroVideo.muted ? "Sound on" : "Mute";
         });
       }
 
-      // Fullscreen cinema lightbox
       const theaterDialog = document.getElementById("theater-dialog");
       const theaterVideo = document.getElementById("theater-video");
       const openTheaterBtn = document.getElementById("open-theater-btn");
       const closeTheaterBtn = document.getElementById("close-theater-btn");
-
       if (theaterDialog && theaterVideo && openTheaterBtn && closeTheaterBtn) {
         openTheaterBtn.addEventListener("click", () => {
           if (heroVideo) heroVideo.pause();
@@ -707,12 +344,9 @@
           if (heroVideo) heroVideo.play().catch(() => {});
         };
         closeTheaterBtn.addEventListener("click", closeTheater);
-        theaterDialog.addEventListener("click", (e) => {
-          if (e.target === theaterDialog) closeTheater();
-        });
+        theaterDialog.addEventListener("click", (e) => { if (e.target === theaterDialog) closeTheater(); });
       }
 
-      // Interactive chapter scrub buttons linked live to the hero 3D showreel
       const chapterBtns = document.querySelectorAll(".chapter-btn");
       chapterBtns.forEach((btn) => {
         btn.addEventListener("click", () => {
@@ -730,107 +364,6 @@
           const t = heroVideo.currentTime;
           const idx = t < 2.61 ? 0 : t < 5.65 ? 1 : t < 10.43 ? 2 : 3;
           chapterBtns.forEach((b, i) => b.setAttribute("aria-pressed", String(i === idx)));
-        });
-      }
-
-      // Selected films interactive switcher
-      const workRows = document.querySelectorAll(".work-row");
-      const indexPlayer = document.getElementById("index-player");
-      const previewTitle = document.getElementById("preview-title");
-      const previewDesc = document.getElementById("preview-desc");
-
-      workRows.forEach((row) => {
-        row.addEventListener("click", () => {
-          workRows.forEach((r) => {
-            r.setAttribute("aria-pressed", "false");
-            const st = r.querySelector(".work-row__state");
-            if (st) st.textContent = "Play";
-          });
-          row.setAttribute("aria-pressed", "true");
-          const activeState = row.querySelector(".work-row__state");
-          if (activeState) activeState.textContent = "Selected";
-          if (indexPlayer) {
-            indexPlayer.src = row.dataset.filmSrc || "";
-            indexPlayer.poster = row.dataset.filmPoster || "";
-            indexPlayer.currentTime = 0;
-            indexPlayer.play().catch(() => {});
-          }
-          if (previewTitle) previewTitle.textContent = row.dataset.filmTitle || "";
-          if (previewDesc) previewDesc.textContent = row.dataset.filmDesc || "";
-        });
-      });
-
-      const planSelect = document.getElementById("f-plan");
-      document.querySelectorAll("[data-pick-plan]").forEach((link) => {
-        link.addEventListener("click", () => {
-          if (planSelect && link.dataset.pickPlan) {
-            planSelect.value = link.dataset.pickPlan;
-          }
-        });
-      });
-
-      const copyEmailBtn = document.getElementById("copy-email-btn");
-      if (copyEmailBtn) {
-        copyEmailBtn.addEventListener("click", () => {
-          navigator.clipboard?.writeText("tamlokyan0204@gmail.com").then(() => {
-            copyEmailBtn.textContent = "Copied!";
-            setTimeout(() => { copyEmailBtn.textContent = "Copy email"; }, 2000);
-          }).catch(() => {});
-        });
-      }
-
-      const form = document.getElementById("enquiry-form");
-      const submitBtn = document.getElementById("submit-btn");
-      const submitLabel = document.getElementById("submit-label");
-      const statusEl = document.getElementById("delivery-hint");
-      if (form) {
-        form.addEventListener("submit", async (e) => {
-          e.preventDefault();
-          const email = document.getElementById("f-email").value.trim();
-          const url = document.getElementById("f-url").value.trim();
-          const plan = document.getElementById("f-plan").value;
-          const notes = document.getElementById("f-notes").value.trim();
-
-          if (submitBtn) submitBtn.disabled = true;
-          if (submitLabel) submitLabel.textContent = "Sending...";
-          if (statusEl) {
-            statusEl.className = "form-status";
-            statusEl.textContent = "Sending your brief directly to FrameShip...";
-          }
-
-          try {
-            const res = await fetch(form.action, {
-              method: "POST",
-              headers: { "Content-Type": "application/json", Accept: "application/json" },
-              body: JSON.stringify({
-                _subject: `FrameShip Inquiry: ${plan}`,
-                email,
-                product_url: url,
-                package: plan,
-                notes: notes || "(none)",
-              }),
-            });
-            if (!res.ok) throw new Error("FormSubmit HTTP " + res.status);
-            if (statusEl) {
-              statusEl.className = "form-status form-status--ok";
-              statusEl.textContent = "Received! Expect a reply (or your 10s preview) within 12 hours.";
-            }
-            if (submitLabel) submitLabel.textContent = "Request sent";
-            form.reset();
-          } catch (err) {
-            const subject = encodeURIComponent(`FrameShip Inquiry: ${plan}`);
-            const body = encodeURIComponent(`From: ${email}\nProduct URL: ${url}\nPackage: ${plan}\n\nNotes:\n${notes}`);
-            if (statusEl) {
-              statusEl.className = "form-status form-status--err";
-              statusEl.textContent = "Direct submit unavailable — opening pre-filled email to tamlokyan0204@gmail.com.";
-            }
-            window.location.href = `mailto:tamlokyan0204@gmail.com?subject=${subject}&body=${body}`;
-          } finally {
-            setTimeout(() => {
-              if (submitBtn) submitBtn.disabled = false;
-              if (submitLabel) submitLabel.textContent = "Send request directly";
-            }, 2500);
-          }
         });
       }
     </script>
