@@ -59,7 +59,7 @@ function tr(key, fallback) {
 document.querySelectorAll("[data-copy-email]").forEach((btn) => {
   btn.addEventListener("click", () => {
     navigator.clipboard?.writeText("tamlokyan0204@gmail.com").then(() => {
-      btn.textContent = tr("common.js.copied", "Copied!");
+      btn.textContent = tr("common.js.copied", "Copied");
       setTimeout(() => {
         btn.textContent = tr("book.contact.copyBtn", "Copy email");
       }, 2000);
@@ -119,7 +119,7 @@ if (form) {
       if (!res.ok) throw new Error("FormSubmit HTTP " + res.status);
       if (statusEl) {
         statusEl.className = "form-status form-status--ok";
-        statusEl.textContent = tr("common.js.sentOk", "Received! Expect a reply (or your 10s preview) within 12 hours.");
+        statusEl.textContent = tr("common.js.sentOk", "Received. Expect a reply (or your 10s preview) within 12 hours.");
       }
       if (submitLabel) submitLabel.textContent = tr("common.js.sentBtn", "Request sent");
       form.reset();
