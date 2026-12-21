@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AGENTWEB — 18s Interactive UI Launch Preview | FrameShip</title>
+    <meta property="og:title" content="AGENTWEB — Custom 18s Interactive UI Launch Preview" />
+    <meta property="og:description" content="A custom 18-second interactive UI launch preview built for agentweb.us by FrameShip Studio. Zero watermarks." />
+    <meta property="og:image" content="https://andytly.github.io/frameship/previews/agentweb-poster.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" type="image/svg+xml" href="../assets/logo.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=JetBrains+Mono:wght@600;700&display=swap" rel="stylesheet" />
+    <style>
+      * { box-sizing: border-box; margin: 0; padding: 0; }
+      body {
+        background: #121110;
+        color: #f0ece4;
+        font-family: "Inter", system-ui, -apple-system, sans-serif;
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+      }
+      .wrap {
+        width: 100%;
+        max-width: 1040px;
+        margin: 0 auto;
+        padding: 36px 24px 64px;
+      }
+      .top {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+        margin-bottom: 32px;
+      }
+      .brand-link {
+        color: #f4f1ea;
+        text-decoration: none;
+        font-weight: 800;
+        letter-spacing: 0.04em;
+        font-size: 16px;
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+      }
+      .pill {
+        padding: 6px 14px;
+        border-radius: 999px;
+        background: rgba(255, 255, 255, 0.07);
+        border: 1px solid rgba(255, 255, 255, 0.14);
+        font-family: "JetBrains Mono", monospace;
+        font-size: 12px;
+        color: #cbd5e1;
+      }
+      h1 {
+        font-size: clamp(28px, 4vw, 44px);
+        font-weight: 800;
+        letter-spacing: -0.03em;
+        line-height: 1.1;
+        margin-bottom: 12px;
+      }
+      .sub {
+        color: #9ca3af;
+        font-size: 16px;
+        line-height: 1.5;
+        margin-bottom: 24px;
+      }
+      .player-box {
+        overflow: hidden;
+        border: 1px solid #332f2b;
+        background: #181715;
+        margin-bottom: 24px;
+        border-radius: 12px;
+      }
+      video {
+        display: block;
+        width: 100%;
+        aspect-ratio: 16 / 9;
+        background: #000;
+      }
+      .actions {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 14px;
+        padding: 20px 24px;
+        background: #181715;
+        border: 1px solid #332f2b;
+        border-radius: 12px;
+      }
+      .offer-copy strong { color: #ffffff; display: block; font-size: 16px; margin-bottom: 4px; }
+      .offer-copy span { color: #9ca3af; font-size: 14px; }
+      .btns { display: flex; flex-wrap: wrap; gap: 10px; }
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 12px 20px;
+        border-radius: 10px;
+        font-size: 14px;
+        font-weight: 700;
+        text-decoration: none;
+        border: 1px solid rgba(255, 255, 255, 0.18);
+        color: #f4f1ea;
+        background: rgba(255, 255, 255, 0.05);
+      }
+      .btn-primary {
+        background: #e89b48;
+        color: #121110;
+        border-color: #e89b48;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <div class="top">
+        <a class="brand-link" href="../index.html">FRAMESHIP STUDIO</a>
+        <span class="pill">CUSTOM 18S INTERACTIVE UI PREVIEW</span>
+      </div>
+      <h1>AGENTWEB — Interactive Launch Concept</h1>
+      <p class="sub">Built from agentweb.us with animated UI motion, telemetry flip &amp; studio micro-foley. Zero watermarks — feel free to download and share.</p>
+      <div class="player-box">
+        <video controls playsinline preload="metadata" poster="agentweb-poster.jpg">
+          <source src="agentweb.mp4" type="video/mp4" />
+        </video>
+      </div>
+      <div class="actions">
+        <div class="offer-copy">
+          <strong>Want the full 35–45s Product Hunt / Hero launch film?</strong>
+          <span>48h turnaround · $0 upfront for founding spots — pay $199 only if you love the final cut.</span>
+        </div>
+        <div class="btns">
+          <a class="btn" href="agentweb.mp4" download="agentweb_launch_teaser.mp4">Download Clean MP4</a>
+          <a class="btn btn-primary" href="../book.html">Claim $0 Upfront Spot →</a>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
